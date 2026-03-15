@@ -1,0 +1,6 @@
+total	65
+MD	27
+ME	14
+ML	1
+MN	15
+MQ	8

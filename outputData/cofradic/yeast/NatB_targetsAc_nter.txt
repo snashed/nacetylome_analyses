@@ -1,0 +1,8 @@
+total	75
+M	1
+MD	33
+ME	15
+MH	1
+MN	16
+MQ	8
+V	1

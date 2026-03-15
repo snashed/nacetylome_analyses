@@ -1,0 +1,7 @@
+total	7
+M	1
+MF	1
+MI	1
+ML	1
+MM	1
+MY	2

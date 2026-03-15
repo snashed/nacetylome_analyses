@@ -1,0 +1,52 @@
+library(Biostrings)
+
+# Read data
+seltrap = read.table("data_microarray.txt", header = T, sep = "\t", row.names=1, na="", dec=",", fill=T)
+natA = read.table("ard1 _bound_limma", sep="\t", header=T)
+natB = read.table("nat3 _bound_limma", sep="\t", header=T)
+natC = read.table("mak3 _bound_limma", sep="\t", header=T)
+map1 = read.table("map1 _bound_limma", sep="\t", header=T)
+map2 = read.table("map2 _bound_limma", sep="\t", header=T)
+seqs = readAAStringSet("UP000002311.fasta")
+names(seqs) = sapply(names(seqs), function(x)unlist(strsplit(x, split="\\|"))[2])
+uniprot = read.table("uniprot ID cer un gene par ligne.txt", sep="\t", header=T, colClass="character")
+# Read data related to mitochondria
+tab = read.table("table uniprot mito.txt", sep="\t", header=T, fill=T, quote="", colClass="character")
+compartment = unlist(lapply(tab[,4], function(x)unlist(strsplit(x, split='\"'))[2]))
+mitoIndex = which(compartment=="Mitochondrion", arr.ind=TRUE)
+withMts = tab[mitoIndex, "Entry"]
+newTab = read.table("new mito reduite.txt", sep="\t", header=T, colClass="character")
+mito = newTab[which(newTab[,"Mito"]=="oui"),"UNIPROT"]
+
+# Rearrange data
+# Add uniprot id
+seltrap = cbind(geneNames=rownames(seltrap), seltrap)
+inter = intersect(seltrap[,"Name"], uniprot[,"Systematic.Name"])
+rownames(seltrap) = seltrap[,"Name"]
+uniprot = uniprot[!duplicated(uniprot[,"Systematic.Name"]),]
+rownames(uniprot) <- uniprot[,"Systematic.Name"]
+seltrap = cbind(uniprot=as.character(uniprot[inter,"Uniprot"]), seltrap[inter,])
+# Add residue at position 2
+n2 = sapply(seltrap[,"uniprot"], function(x)ifelse(x %in% names(seqs), substr(as.character(seqs[x]), 2,2), ""))
+nter = sapply(seltrap[,"uniprot"], function(x)ifelse(x %in% names(seqs), substr(as.character(seqs[x]), 1,50), ""))
+inMito = ifelse(seltrap[,"uniprot"] %in% mito, "yes", "no")
+mts = ifelse(seltrap[,"uniprot"] %in% withMts, "yes", "no")
+seltrap = cbind(seltrap, n2=as.character(n2), nter=as.character(nter), inMito, mts)
+# Add columns with limma results
+myList = list(natA[,"Name"], natB[,"Name"], natC[,"Name"], map1[,"Name"], map2[,"Name"])
+limma = c()
+for(i in 1:length(myList)){
+  targets = sapply(seltrap[,"Name"], function(x)if(x %in% myList[[i]]) "yes" else "no")
+  limma = cbind(limma, targets)
+}
+colnames(limma) = c("Ard1.limma", "Nat3.limma", "Mak3.limma", "Map1.limma", "Map2.limma")
+seltrap = cbind(seltrap, limma)
+# Numeric
+for(i in 7:34) seltrap[,i] = suppressWarnings(as.numeric(seltrap[,i]))
+# Remove lines with only NA values
+myTest = c()
+for(i in 1:nrow(seltrap)){
+  myTest = c(myTest, all(is.na(seltrap[i,7:34])))
+}
+seltrap = seltrap[!myTest,]
+write.table(seltrap, "seltrap_data.txt", sep="\t", quote=F, row.names=F, col.names=T)

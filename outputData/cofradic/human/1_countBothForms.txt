@@ -1,0 +1,10 @@
+MV	30
+MT	26
+MA	19
+MS	12
+MG	10
+MP	9
+MM	8
+MK	2
+MD	1
+ME	1

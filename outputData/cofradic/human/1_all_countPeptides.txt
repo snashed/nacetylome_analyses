@@ -1,0 +1,6 @@
+nbOfDatasets	nbOfProteins	propOfProteins
+1	628	30.6
+2	403	19.6
+3	405	19.7
+4	342	16.7
+5	273	13.3

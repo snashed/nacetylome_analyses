@@ -1,0 +1,12 @@
+total	44
+MA	1
+MF	3
+MI	4
+MK	11
+ML	6
+MM	1
+MQ	2
+MS	4
+MT	3
+MV	6
+MY	3

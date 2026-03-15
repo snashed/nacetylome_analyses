@@ -1,0 +1,585 @@
+# accession	start	end	sequence	P1 (if any)	UNIPROT	Description	substr yNaa50	substr hNaa50p	yNaa50p	ynaa50-?	y[hNAA50]	Setups	N-term modification status control yeast	yNaa50p	ynaa50-?	y[hNAA50]	Identified Naa60p setup	Substrate hNaa60p	Ctrl (hNaa60)	hNaa60	Isoforms	yNaa50 (#)	score yNaa50p	yNaa50 (MODs)	ynaa50-? (#)	score ynaa50-?	ynaa50-? (MODs)	y[hNAA50] (#)	score y[hNAA50]	y[hNAA50] (MODs)		
+accession	start	end	sequence	P1	UNIPROT	Description	substr yNaa50	substr hNaa50p	yNaa50p	ynaa50d	y[hNAA50]	Setups	nter.wt	yNaa50p	ynaa50d	y[hNAA50]	Naa60p.setup	Substrate.hNaa60p	Ctrl.hNaa60	hNaa60	Isoforms	yNaa50	score yNaa50p	yNaa50	ynaa50d	score ynaa50d	ynaa50d	y[hNAA50]	score y[hNAA50]	y[hNAA50].MODs		
+A6ZNU5	2	23	AAGVPKIDALESLGNPLEDAKR	M	RPIA_YEAS7	Ribose-5-phosphate isomerase			?	?	?	1,2,3	partial Ac-	7%	5%	7%	?		6%	7%	Q12189 (2-23)	2	43	AcD3C13	2	69	AcD3C13	1	28	AcD3C13		
+P53324	2	15	AANSGLDSKVEYYR	M	YG5J_YEAST	Uncharacterized protein YGR263C				?		2	100% free		0%										1	38	Ace					
+P32912	2	14	AANSVGKMSEKLR	M	VAM7_YEAST	Vacuolar morphogenesis protein 7	?		?	?	?	1,2,3	100% Ac	100%	87%	92%	?		91%	92%		2	85	Ace	2	75	Ace	1	30	Ace		
+Q00772	2	7	ADKIER	M	SLT2_YEAST	Mitogen-activated protein kinase SLT2/MPK1				?	?	2,3	100% Ac		100%	100%									1	33	Ace	1	30	Ace		
+P32563	2	10	AEKEEAIFR	M	VPH1_YEAST	V-type proton ATPase subunit a, vacuolar isoform			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	65	Ace	3	75	Ace	1	30	Ace		
+P25359	2	24	AESTTLETIEIHPITFPPEVLAR	M	RRP43_YEAST	Exosome complex component RRP43				?		2	100% Ac		100%										1	48	Ace					
+P17255	2	9	AGAIENAR	M	VATA_YEAST	V-type proton ATPase catalytic subunit A			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		8	77	Ace	5	77	Ace	6	30	Ace		
+P40474	2	10	AGATSSIIR	M	QDR2_YEAST	Quinidine resistance protein 2		?	?	?	?	1,2,3	partial Ac-	9%	15%	23%	?	?	8%	30%		2	63	AcD3C13,Ace	2	63	Ace,AcD3C13	2	29	Ace,AcD3C13		
+Q06344	2	14	AGENPKKEGVDAR	M	ESF1_YEAST	Pre-rRNA-processing protein ESF1			?	?	?	1,2,3	partial Ac-	4%	7%	0%	?		4%	3%		1	67	AcD3C13	2	82	AcD3C13	3	30	AcD3C13		
+P0C2H8	2	10	AGLKDVVTR	M	RL31A_YEAST	60S ribosomal protein L31-A			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%	P0C2H9 (2-10)	22	57	AcD3C13	20	57	AcD3C13	23	28	AcD3C13		
+Q02256	2	14	AGNANSVDEEVTR	M	PVH1_YEAST	Tyrosine-protein phosphatase YVH1			?	?	?	1,2,3	partial Ac-	90%	88%	94%	?		88%	88%		1	81	Ace	1	77	Ace	4	27	Ace		
+P39741	2	10	AGVKAYELR	M	RL35_YEAST	60S ribosomal protein L35			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		22	66	AcD3C13	14	67	AcD3C13	23	29	AcD3C13		
+Q12676	2	9	AIELGLSR	M	FOLD_YEAST	Folylpolyglutamate synthase				?	?	2,3	partial Ac-		N.D.	76%									1	39	Ace	1	29	Ace		
+P53929	2	10	AIENIYIAR	M	YNK8_YEAST	Uncharacterized protein YNL108C			?	?	?	1,2,3	partial Ac-	N.D.	4%	8%	?		N.D.	9%		3	66	Ace,AcD3C13	6	77	AcD3C13,Ace	3	30	AcD3C13,Ace		
+P40850	2	13	AIKSLESFLFER	M	MKT1_YEAST	Protein MKT1			?		?	1,3	100% free	0%		0%						1	41	AcD3C13				1	29	AcD3C13		
+P40212	2	15	AISKNLPILKNHFR	M	RL13B_YEAST	60S ribosomal protein L13-B			?	?	?	1,2,3	partial Ac-	3%	0%	0%	?		0%	N.I.	Q12690 (2-15)	4	77	AcD3C13	2	58	AcD3C13	2	23	AcD3C13		
+P0C2H6	2	15	AKFLKAGKVAVVVR	M	RL27A_YEAST	60S ribosomal protein L27-A			?	?	?	1,2,3	100% free	0%	0%	0%					P0C2H7 (2-15)	52	97	AcD3C13	3	68	AcD3C13	5	18	AcD3C13		
+P53914	2	9	AKKAIDSR	M	KRE33_YEAST	UPF0202 protein KRE33				?		2	100% free		0%		?		N.I.	4%					1	38	AcD3C13					
+Q04500	2	9	AKKKSKSR	M	UTP14_YEAST	U3 small nucleolar RNA-associated protein 14			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		3	58	AcD3C13	2	50	AcD3C13	2	17	AcD3C13		
+Q08979	2	15	AKKNKKDKEAKKAR	M	KEL3_YEAST	Kelch repeat-containing protein 3			?		?	1,3	100% free	0%		0%	?		0%	N.I.		1	37	AcD3C13				1	15	AcD3C13		
+P38779	2	34	AKKSNSKKSTPVSTPSKEKKKVIEKKSSTAIPR	M	CIC1_YEAST	Proteasome-interacting protein CIC1			?		?	1,3	N.D.	N.D.		N.D.						1	34	AcD3C13				1	12	AcD3C13		
+P53217	2	9	AKTIKVIR	M	YG1I_YEAST	Uncharacterized membrane protein YGR026W			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	10%		1	57	AcD3C13	1	51	AcD3C13	2	16	AcD3C13		
+Q12087	2	10	AKVHGSLAR	M	RS30_YEAST	40S ribosomal protein S30			?			1	100% free	0%								2	62	AcD3C13								
+P09959	2	8	ALEEVVR	M	SWI6_YEAST	Regulatory protein SWI6			?	?		1,2	100% free	0%	0%							1	65	AcD3C13	1	65	AcD3C13					
+P15891	2	13	ALEPIDYTTHSR	M	ABP1_YEAST	Actin-binding protein			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	82	Ace	3	81	Ace	1	30	Ace		
+P38805	2	15	ALGNEINITNKLKR	M	RPF1_YEAST	Ribosome production factor 1			?	?	?	1,2,3	100% free	0%	0%	3%	?		0%	0%		3	80	AcD3C13	2	82	AcD3C13	2	25	AcD3C13		
+P38835	2	15	ALPIEGKLSMANNR	M	YHT1_YEAST	PH domain-containing protein YHR131C				?		2	N.D.		N.D.		?		N.I.	N.D.					1	46	Ace					
+Q03880	2	7	ANFFVR	M	PKR1_YEAST	V-type ATPase assembly factor PKR1					?	3	N.D.			N.D.												2	30	AcD3C13,Ace		
+P13259	2	12	ANPTTGKSSIR	M	PCY1_YEAST	Choline-phosphate cytidylyltransferase			?	?	?	1,2,3	100% free	0%	3%	4%	?		0%	N.I.		1	75	AcD3C13	1	88	AcD3C13	1	30	AcD3C13		
+P53215	2	10	ANSKFGYVR	M	THG1_YEAST	tRNA(His) guanylyltransferase			?	?	?	1,2,3	partial Ac-	97%	93%	97%	?		N.I.	100%		1	48	Ace	1	68	Ace	1	31	Ace		
+P38009	2	23	ANYTKTAILSVYDKTGLLDLAR	M	PUR92_YEAST	Bifunctional purine biosynthesis protein ADE17			?	?	?	1,2,3	partial Ac-	17%	9%	14%						6	80	AcD3C13	3	86	AcD3C13	1	27	AcD3C13		
+P17076	2	23	APGKKVAPAPFGAKSTKSNKTR	M	RL8A_YEAST	60S ribosomal protein L8-A					?	3	N.D.			N.D.	?		0%	N.I.								2	22	AcD3C13		
+A7A239	2	9	APKKPSKR	M	LOC1_YEAS7	60S ribosomal subunit assembly/export protein LOC1			?		?	1,3	100% free	0%		0%					P43586 (2-9)	1	26	AcD3C13				1	21	AcD3C13		
+Q04373	2	12	APLTKKTNGKR	M	PUF6_YEAST	Pumilio homology domain family member 6			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		2	60	AcD3C13	1	54	AcD3C13	1	22	AcD3C13		
+P04456	2	27	APSAKATAAKKAVVKGTNGKKALKVR	M	RL25_YEAST	60S ribosomal protein L25			?	?	?	1,2,3	partial Ac-	N.D.	4%	0%	?		0%	0%		18	76	AcD3C13	6	59	AcD3C13	7	10	AcD3C13		
+P53930	2	8	APTISKR	M	AF9_YEAST	Protein AF-9 homolog				?	?	2,3	100% free		0%	0%									1	31	AcD3C13	1	28	AcD3C13		
+P08524	2	8	ASEKEIR	M	FPPS_YEAST	Farnesyl pyrophosphate synthase			?	?	?	1,2,3	partial Ac-	62%	57%	61%	?		N.D.	N.D.		8	54	AcD3C13,Ace	7	55	Ace,AcD3C13	10	29	Ace,AcD3C13		
+P40014	2	12	ASIDAFSDLER	M	SPC25_YEAST	Kinetochore protein SPC25			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%		1	79	Ace	2	66	Ace	1	29	Ace		
+P32452	2	7	ASKTLR	M	PHA2_YEAST	Putative prephenate dehydratase				?	?	2,3	100% Ac		100%	91%									1	41	Ace	1	30	Ace		
+P52490	2	7	ASLPKR	M	UBC13_YEAST	Ubiquitin-conjugating enzyme E2 13			?	?	?	1,2,3	100% Ac	100%	100%	100%						4	43	Ace	1	41	Ace	2	28	Ace		
+P38011	2	10	ASNEVLVLR	M	GBLP_YEAST	Guanine nucleotide-binding protein subunit beta-like protein			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		11	76	Ace	8	79	Ace	13	29	Ace		
+Q12447	2	15	ASSSSTLPLHMYIR	M	PAA1_YEAST	Polyamine N-acetyltransferase 1			?	?	?	1,2,3	partial Ac-	97%	95%	98%						2	51	Ace	2	46	Ace	1	30	Ace		
+P07259	2	20	ATIAPTAPITPPMESTGDR	M	PYR1_YEAST	Protein URA1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		6	46	Ace	4	56	Ace	4	29	Ace		
+Q07533	2	17	ATNLTSLKPPFKVKAR	M	CYK3_YEAST	Cytokinesis protein 3				?		2	100% Ac		100%										1	29	Ace					
+P38987	2	16	ATPSTGANNSIPAVR	M	TEM1_YEAST	Protein TEM1				?	?	2,3	100% Ac		100%	100%									1	35	Ace	1	30	Ace		
+A6ZV87	2	7	AVDVPR	M	VMA21_YEAS7	Vacuolar ATPase assembly integral membrane protein VMA21				?	?	2,3	100% free		0%	8%					B3LIC1 (2-7)^AP41806 (2-7)				1	30	AcD3C13	1	29	AcD3C13		
+P22213	2	9	AVEEIASR	M	SLY1_YEAST	Protein SLY1			?	?	?	1,2,3	100% free	1%	1%	2%	?		N.I.	0%		1	66	AcD3C13	1	71	AcD3C13	1	31	AcD3C13		
+A6ZM02	2	8	AVGKNKR	M	RS3A2_YEAS7	40S ribosomal protein S1-B			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%	A7A1W1 (2-8)^AB3LLJ2 (2-8)^AB3RHV0 (2-8)^AB5VNY0 (2-8)^AB5VP69 (2-8)^AC7GSL4 (2-8)^AC7GVZ9 (2-8)^AP23248 (2-8)^AP33442 (2-8)	8	43	AcD3C13	18	49	AcD3C13	12	24	AcD3C13		
+A6ZZJ1	2	9	AVIKKGAR	M	MYO3_YEAS7	Myosin-3				?	?	2,3	100% free		0%	0%	?		0%	0%	P36006 (2-9)				1	59	AcD3C13	1	23	AcD3C13		
+Q06339	2	9	AVIPAKKR	M	TFC6_YEAST	Transcription factor tau 91 kDa subunit			?	?	?	1,2,3	100% free	0%	0%	1%	?		N.I.	N.I.		1	37	AcD3C13	1	43	AcD3C13	1	19	AcD3C13		
+P00924	2	9	AVSKVYAR	M	ENO1_YEAST	Enolase 1			?	?	?	1,2,3	100% free	2%	0%	0%	?		1%	0%	P00925 (2-9)	127	67	AcD3C13	74	69	AcD3C13	143	28	AcD3C13		
+P49089	2	9	CGIFAAFR	M	ASNS1_YEAST	Asparagine synthetase [glutamine-hydrolyzing] 1			?	?		1,2	100% free	0%	0%		?		0%	N.I.		1	55	AcD3C13	4	62	AcD3C13					
+P14742	2	14	CGIFGYCNYLVER	M	GFA1_YEAST	Glucosamine--fructose-6-phosphate aminotransferase [isomerizing]				?	?	2,3	100% free		0%	0%									1	72	AcD3C13	1	27	AcD3C13		
+P53275	2	8	CILMATR	M	YG37_YEAST	Uncharacterized protein YGR127W			?		?	1,3	100% free	0%		0%	?		0%	N.I.		1	55	AcD3C13				1	30	AcD3C13		
+P0C0X0	2	18	DSKTPVTLAKVIKVLGR	M	RS28B_YEAST	40S ribosomal protein S28-B					?	3	N.D.			0%	?		0%	0%								1	18	AcD3C13		
+P40971	2	15	FESVNLDENSPEDR	M	LYS14_YEAST	Lysine biosynthesis regulatory protein LYS14				?		2	100% free		0%										1	61	AcD3C13					
+P41807	2	17	GATKILMDSTHFNEIR	M	VATH_YEAST	V-type proton ATPase subunit H			?	?	?	1,2,3	100% free	0%	0%	0%						2	73	AcD3C13	3	69	AcD3C13	2	30	AcD3C13		
+P54780	2	12	GAYKYLEELER	M	RL15B_YEAST	60S ribosomal protein L15-B			?	?		1,2	100% free	0%	0%							1	58	AcD3C13	2	60	AcD3C13					
+A6ZQG7	2	8	GDEKLSR	M	HAL5_YEAS7	Serine/threonine-protein kinase HAL5				?	?	2,3	partial Ac-		40%	46%					P38970 (2-8)				1	47	AcD3C13	2	31	Ace,AcD3C13		
+P25694	2	17	GEEHKPLLDASGVDPR	M	CDC48_YEAST	Cell division control protein 48			?	?	?	1,2,3	100% free	0%	1%	0%	?		0%	0%		1	53	AcD3C13	1	65	AcD3C13	2	30	AcD3C13		
+P53295	2	16	GIIDKIKAIEEEMAR	M	YG3Y_YEAST	Uncharacterized GTP-binding protein YGR173W			?	?	?	1,2,3	100% free	0%	0%	0%						3	67	AcD3C13	3	58	AcD3C13	3	29	AcD3C13		
+A7A261	2	9	GINNPIPR	M	LSB3_YEAS7	LAS seventeen-binding protein 3			?		?	1,3	100% free	N.D.		0%					P32793 (2-9)^AP43603 (2-9)	1	42	AcD3C13				1	30	AcD3C13		
+P22147	2	8	GIPKFFR	M	XRN1_YEAST	5'-3' exoribonuclease 1				?		2	100% free		0%										2	41	AcD3C13					
+Q05498	2	8	GKAKKTR	M	FCF1_YEAST	rRNA-processing protein FCF1				?	?	2,3	100% free		0%	0%									1	40	AcD3C13	3	21	AcD3C13		
+P32495	2	23	GKDNKEHKESKESKTVDNYEAR	M	NHP2_YEAST	H/ACA ribonucleoprotein complex subunit 2			?	?		1,2	100% free	0%	0%		?		N.I.	0%		1	64	AcD3C13	1	33	AcD3C13					
+P17558	2	19	GKGAAKYGFKSGVFPTTR	M	RTPT_YEAST	37S ribosomal protein PET123, mitochondrial			?	?		1,2	100% free	0%	0%		?		N.D.	6%		1	90	AcD3C13	1	58	AcD3C13					
+P49166	2	11	GKGTPSFGKR	M	RL37A_YEAST	60S ribosomal protein L37-A			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%	P51402 (2-11)	11	80	AcD3C13	8	73	AcD3C13	10	29	AcD3C13		
+P38912	2	13	GKKNTKGGKKGR	M	IF1A_YEAST	Eukaryotic translation initiation factor 1A			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		11	67	AcD3C13	5	67	AcD3C13	5	19	AcD3C13		
+P38208	2	7	GKKTFR	M	POP8_YEAST	Ribonucleases P/MRP protein subunit POP8				?	?	2,3	100% free		0%	0%									1	26	AcD3C13	1	24	AcD3C13		
+P34162	2	11	GKSAVIFVER	M	MED20_YEAST	Mediator of RNA polymerase II transcription subunit 20			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	N.D.		3	81	AcD3C13	3	86	AcD3C13	3	28	AcD3C13		
+P38238	2	9	GKSSKDKR	M	TRM7_YEAST	tRNA (uridine-2'-O-)-methyltransferase TRM7					?	3	N.D.			0%	?		0%	0%								1	26	AcD3C13		
+P40580	2	12	GKVILITGASR	M	YIV6_YEAST	Uncharacterized oxidoreductase YIR036C			?	?	?	1,2,3	100% free	0%	0%	0%						2	80	AcD3C13	2	76	AcD3C13	2	23	AcD3C13		
+P40579	2	12	GKVILVTGVSR	M	YIV5_YEAST	Uncharacterized oxidoreductase YIR035C			?	?	?	1,2,3	100% free	0%	0%	0%						2	84	AcD3C13	3	80	AcD3C13	2	23	AcD3C13		
+Q12446	2	14	GLLNSSDKEIIKR	M	LAS17_YEAST	Proline-rich protein LAS17			?	?	?	1,2,3	100% free	N.D.	0%	0%						2	68	AcD3C13	1	71	AcD3C13	1	27	AcD3C13		
+P32347	2	14	GNFPAPKNDLILR	M	DCUP_YEAST	Uroporphyrinogen decarboxylase			?			1	100% free	0%								2	56	AcD3C13								
+P38321	2	16	GSNKEAKNIDSKNDR	M	YB75_YEAST	Uncharacterized protein YBR225W				?	?	2,3	partial Ac-		8%	8%									1	38	AcD3C13	1	30	AcD3C13		
+P18888	2	8	GVIKKKR	M	SNF6_YEAST	Transcription regulatory protein SNF6			?	?		1,2	100% free	0%	0%		?		0%	0%		1	22	AcD3C13	1	42	AcD3C13					
+P14796	1	21	IIEPSLKALASKYNCDKSVCR		RL40_YEAST	60S ribosomal protein L40			?	?	?	1,2,3	100% free	2%	0%	2%	?		0%	0%		7	75	AcD3C13	6	63	AcD3C13	9	29	AcD3C13		
+P39676	2	7	LAEKTR	M	FHP_YEAST	Flavohemoprotein			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	N.I.		2	44	AcD3C13	1	38	AcD3C13	1	27	AcD3C13		
+P0C2H8	1	10	MAGLKDVVTR		RL31A_YEAST	60S ribosomal protein L31-A					?	3	N.D.			92%	?		N.I.	87%	P0C2H9 (1-10)							1	31	Ace		
+P39741	1	10	MAGVKAYELR		RL35_YEAST	60S ribosomal protein L35			?	?	?	1,2,3	100% free	0%	0%	8%						1	79	AcD3C13	1	52	AcD3C13	1	30	AcD3C13		
+P38068	1	8	MAIVINKR		GLRX7_YEAST	Monothiol glutaredoxin-7			?			1	100% free	0%								1	50	AcD3C13								
+P08524	1	8	MASEKEIR		FPPS_YEAST	Farnesyl pyrophosphate synthase					?	3	N.D.			100%												2	30	Ace		
+A6ZM02	1	8	MAVGKNKR		RS3A2_YEAS7	40S ribosomal protein S1-B					?	3	N.D.			100%	?		N.I.	69%	A7A1W1 (1-8)^AB3LLJ2 (1-8)^AB3RHV0 (1-8)^AB5VNY0 (1-8)^AB5VP69 (1-8)^AC7GSL4 (1-8)^AC7GVZ9 (1-8)^AP23248 (1-8)^AP33442 (1-8)							1	30	Ace		
+P00925	1	9	MAVSKVYAR		ENO2_YEAST	Enolase 2		?		?	?	2,3	100% free		0%	40%	?	?	2%	50%	P00924 (1-9)				2	38	AcD3C13	4	31	Ace,AcD3C13		
+P40022	1	11	MDAFSLKKDNR		YEM4_YEAST	Uncharacterized protein YER034W			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.D.		3	90	Ace	6	81	Ace	4	30	Ace		
+P39523	1	11	MDAGLSTMATR		YM11_YEAST	Uncharacterized protein YMR124W			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	102	Ace	3	102	Ace	4	26	Ace		
+P46957	1	12	MDALLTKFNEDR		DPOD2_YEAST	DNA polymerase delta small subunit			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.D.	N.D.		1	83	Ace	3	84	Ace	2	30	Ace		
+P47043	1	7	MDALTPR		ZAP1_YEAST	Zinc-responsive transcriptional regulator ZAP1			?		?	1,3	100% Ac	100%		100%						1	41	Ace				1	30	Ace		
+Q99385	1	17	MDATTPLLTVANSHPAR		VCX1_YEAST	Vacuolar calcium ion transporter			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	98%		1	65	Ace	1	56	Ace	1	30	Ace		
+P07149	1	7	MDAYSTR		FAS1_YEAST	Fatty acid synthase subunit beta					?	3	N.D.			100%	?		100%	100%								1	23	Ace		
+P25588	1	16	MDDALHALSSLTAKKR		MRC1_YEAST	Mediator of replication checkpoint protein 1			?			1	100% Ac	100%			?		N.I.	100%		1	49	Ace								
+P03872	1	15	MDDIETAKNLTVKAR		REP2_YEAST	Partitioning protein REP2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	92	Ace	4	83	Ace	3	30	Ace		
+P13185	1	14	MDDYHVNTAFSMGR		KIN1_YEAST	Serine/threonine protein kinase KIN1			?			1	100% Ac	100%			?		N.I.	100%		2	44	Ace								
+P32380	1	27	MDEASHLPNGSLKNMEFTPVGFIKSKR		NUF1_YEAST	Protein NUF1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		56%	N.I.		1	38	Ace	1	44	Ace	1	29	Ace		
+Q12530	1	9	MDEMDNVIR		RMP1_YEAST	Ribonuclease MRP protein subunit RMP1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	34	Ace	1	32	Ace	4	23	Ace		
+P53079	1	9	MDEVLPLFR		COG1_YEAST	Conserved oligomeric Golgi complex subunit 1			?	?		1,2	100% Ac	100%	100%		?		100%	100%		1	53	Ace	1	35	Ace					
+P15303	1	13	MDFETNEDINGVR		SEC23_YEAST	Protein transport protein SEC23			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		6	88	Ace	5	92	Ace	5	23	Ace		
+P46670	1	12	MDFTAKIKELER		TBCC_YEAST	Tubulin-specific chaperone C			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	94	Ace	2	71	Ace	4	30	Ace		
+P53277	1	15	MDFYKLDEKLKELKR		SYF2_YEAST	Pre-mRNA-splicing factor SYF2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	40	Ace	1	37	Ace	2	28	Ace		
+Q03718	1	15	MDGALINSVLYVSPR		NSE5_YEAST	Non-structural maintenance of chromosome element 5			?		?	1,3	100% Ac	100%		100%						1	53	Ace				1	30	Ace		
+Q12417	1	20	MDGNDHKVENLGDVDKFYSR		PRP46_YEAST	Pre-mRNA-splicing factor PRP46			?	?		1,2	100% Ac	100%	100%							1	50	Ace	1	50	Ace					
+A6ZU15	1	5	MDIFR		ROK1_YEAST	ATP-dependent RNA helicase ROK1				?		2	100% Ac		100%						P36421 (135-139)^AP45818 (1-5)^AQ12229 (1-5)				1	33	Ace					
+P22141	1	8	MDIILGIR		PSB2_YEAST	Proteasome component C11			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		7	77	Ace	7	77	Ace	8	30	Ace		
+Q08986	1	6	MDILKR		SAM3_YEAST	S-adenosylmethionine permease SAM3			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	45	Ace	3	53	Ace	2	30	Ace		
+P17536	1	5	MDKIR		TPM1_YEAST	Tropomyosin-1				?	?	2,3	100% Ac		100%	100%	?		100%	100%	P32357 (123-127)				4	37	Ace	10	31	Ace		
+P36047	1	16	MDKNSVNKDSEEKDER		SDS22_YEAST	Protein phosphatase 1 regulatory subunit SDS22			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.D.		4	95	Ace	3	104	Ace	3	27	Ace		
+Q08471	1	9	MDKSMIKKR		MSA1_YEAST	G1-specific transcription factors activator MSA1			?		?	1,3	100% Ac	100%		100%	?		100%	100%		1	34	Ace				3	30	Ace		
+P53389	1	7	MDKYTNR		HOL1_YEAST	Protein HOL1				?	?	2,3	100% Ac		100%	100%	?		100%	100%					1	47	Ace	3	29	Ace		
+P32345	2	12	MDLDKIIASLR	M	PP4C_YEAST	Serine/threonine-protein phosphatase 4 catalytic subunit			?	?	?	1,2,3	100% Ac	98%	100%	97%	?		89%	93%		1	69	Ace	1	57	Ace	1	30	Ace		
+P32566	1	6	MDLFKR		SMI1_YEAST	Cell wall assembly regulator SMI1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	52	Ace	1	48	Ace	1	30	Ace		
+Q08553	1	10	MDLPKDKSDR		SYC1_YEAST	Protein SYC1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%		1	50	Ace	2	53	Ace	1	30	Ace		
+P00498	1	10	MDLVNHLTDR		HIS1_YEAST	ATP phosphoribosyltransferase			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	60	Ace	2	49	Ace	1	29	Ace		
+Q06624	1	18	MDMKVEKLSEDEIALYDR		RHC31_YEAST	DNA damage tolerance protein RHC31			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.D.	100%		2	83	Ace	4	57	Ace	2	29	Ace		
+Q06104	1	18	MDNFESTAEGNLSIGNKR		YPR09_YEAST	Uncharacterized membrane protein YPR109W					?	3	N.D.			100%	?		N.D.	100%								1	27	Ace		
+Q02821	1	17	MDNGTDSSTSKFVPEYR		IMA1_YEAST	Importin subunit alpha			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		99%	100%		3	86	Ace	7	70	Ace	4	25	Ace		
+Q3E7X9	1	18	MDNKTPVTLAKVIKVLGR		RS28A_YEAST	40S ribosomal protein S28-A			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		9	89	Ace	17	97	Ace	17	24	Ace		
+A6ZMM3	1	12	MDNTTNINTNER		MSS11_YEAS7	Transcription activator MSS11			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.	Q03825 (1-12)	1	43	Ace	2	43	Ace	1	24	Ace		
+Q12021	1	8	MDPFLEFR		RAD28_YEAST	Radiation-sensitive protein 28			?			1	100% Ac	100%								1	36	Ace								
+P60010	1	28	MDSEVAALVIDNGSGMCKAGFAGDDAPR		ACT_YEAST	Actin			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.D.	90%		14	114	Ace	20	122	Ace	22	22	Ace		
+P25611	1	10	MDSITVKKPR		YCZ6_YEAST	Uncharacterized transcriptional regulatory protein YCR106W			?		?	1,3	100% Ac	100%		100%	?		100%	100%		1	42	Ace				1	30	Ace		
+P0C0X0	1	18	MDSKTPVTLAKVIKVLGR		RS28B_YEAST	40S ribosomal protein S28-B			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		10	71	Ace	12	111	Ace	17	23	Ace		
+P40450	1	11	MDSSPNKKTYR		BNR1_YEAST	BNI1-related protein 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	54	Ace	1	42	Ace	1	30	Ace		
+P32641	1	9	MDSTNLNKR		RAD24_YEAST	Checkpoint protein RAD24			?		?	1,3	100% Ac	100%		100%						1	81	Ace				1	30	Ace		
+P53973	1	20	MDSVMVKKEVLENPDHDLKR		HDA1_YEAST	Histone deacetylase HDA1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.D.	100%		2	37	Ace	1	47	Ace	3	29	Ace		
+P42937	1	19	MDSYSITNVKYLDPTELHR		YG4E_YEAST	Uncharacterized protein YGR203W			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.D.		2	81	Ace	4	95	Ace	3	28	Ace		
+Q2V2P8	1	12	MDTEALANYLLR		YD74A_YEAST	Uncharacterized protein YDR374W-A			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	71	Ace	1	69	Ace	3	29	Ace		
+Q2V2P1	1	17	MDTEEKKKTTASVEHAR		YL146_YEAST	Coiled-coil domain-containing protein YLR146W-A			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	99%		1	34	Ace	1	35	Ace	1	30	Ace		
+P48363	1	13	MDTLFNSTEKNAR		PFD3_YEAST	Prefoldin subunit 3			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		9	97	Ace	5	76	Ace	5	28	Ace		
+Q04779	1	10	MDTSKKDTTR		RCO1_YEAST	Transcriptional regulatory protein RCO1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	53	Ace	3	58	Ace	2	30	Ace		
+Q04007	1	16	MDTVGTDAAAASINER		YDR86_YEAST	Uncharacterized protein YDR186C				?		2	100% Ac		100%		?		100%	100%					1	107	Ace					
+P07250	1	8	MDTVNNYR		IPMK_YEAST	Inositol polyphosphate multikinase			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	66	Ace	2	69	Ace	2	25	Ace		
+Q08236	1	11	MDTVTVLNELR		AVO1_YEAST	Target of rapamycin complex 2 subunit AVO1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	96	Ace	1	92	Ace	1	30	Ace		
+P47130	1	13	MDVDIGCYFEEKR		CSN12_YEAST	Cop9 signalosome complex subunit 12			?	?		1,2	100% Ac	100%	100%							1	39	Ace	1	72	Ace					
+P40318	1	11	MDVDSDVNVSR		SSM4_YEAST	E3 ubiquitin-protein ligase Doa10			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		4	98	Ace	2	84	Ace	5	26	Ace		
+P35201	1	11	MDYMKLGLKSR		MIF2_YEAST	Protein MIF2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	58	Ace	1	61	Ace	1	31	Ace		
+P32829	1	10	MDYPDPDTIR		MRE11_YEAST	Double-strand break repair protein MRE11			?		?	1,3	100% Ac	100%		100%	?		100%	100%		1	55	Ace				2	25	Ace		
+Q12016	1	11	MEADDHVSLFR		VPS68_YEAST	Vacuolar protein sorting-associated protein 68			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	76	Ace	2	63	Ace	1	26	Ace		
+P32893	1	8	MECFVPLR		KRE11_YEAST	Beta-glucan synthesis-associated protein KRE11			?	?	?	1,2,3	100% Ac	100%	100%	100%						2	31	Ace	1	35	Ace	1	29	Ace		
+P38801	1	12	MEDIEKIKPYVR		LRP1_YEAST	Exosome complex protein LRP1			?	?	?	1,2,3	100% Ac	100%	100%	100%						2	46	Ace	1	54	Ace	2	30	Ace		
+Q04004	1	7	MEDKLDR		PLP1_YEAST	Phosducin-like protein 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	54	Ace	4	51	Ace	2	29	Ace		
+P40555	1	22	MEEEELSKLLANVKIDPSLTSR		PSMD9_YEAST	Probable 26S proteasome regulatory subunit p27			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		98%	N.I.		1	50	Ace	2	49	Ace	2	29	Ace		
+Q03508	1	8	MEEFEEFR		YM8F_YEAST	Uncharacterized protein YMR265C			?			1	100% Ac	100%								1	39	Ace								
+P32558	1	14	MEELNIDFDVFKKR		SPT16_YEAST	FACT complex subunit SPT16				?	?	2,3	100% Ac		100%	N.D.	?		N.I.	100%					3	62	Ace	2	30	Ace		
+Q06152	1	8	MEESKTKR		YL271_YEAST	Uncharacterized protein YLR271W			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	39	Ace	1	57	Ace	2	30	Ace		
+P23615	1	12	MEETGDSKLVPR		SPT6_YEAST	Transcription elongation factor SPT6			?		?	1,3	100% Ac	100%		100%						3	73	Ace				3	29	Ace		
+P38818	1	6	MEEVFR		CTM1_YEAST	Cytochrome c lysine N-methyltransferase 1					?	3	N.D.			100%												1	28	Ace		
+P06245	1	7	MEFVAER		KAPB_YEAST	cAMP-dependent protein kinase type 2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		5	41	Ace	2	44	Ace	1	28	Ace		
+P24279	1	24	MEGSTGFDGDATTFFAPDAVFGDR		MCM3_YEAST	DNA replication licensing factor MCM3				?	?	2,3	100% Ac		100%	100%	?		100%	N.I.					1	40	Ace	2	20	Ace		
+P32366	1	18	MEGVYFNIDNGFIEGVVR		VA0D_YEAST	V-type proton ATPase subunit d				?		2	100% Ac		100%		?		100%	N.I.					1	32	Ace					
+P38863	1	9	MEIKEVDDR		SPC97_YEAST	Spindle pole body component SPC97			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	75	Ace	2	54	Ace	1	29	Ace		
+Q03503	1	11	MEIVYKPLDIR		NAA30_YEAST	N-alpha-acetyltransferase 30, NatC catalytic subunit			?	?	?	1,2,3	100% Ac	100%	100%	N.D.	?		100%	100%		2	73	Ace	2	66	Ace	2	31	Ace		
+Q04697	1	6	MEIYIR		GSF2_YEAST	Glucose-signaling factor 2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	46	Ace	4	49	Ace	1	30	Ace		
+Q05979	1	16	MEKALELDGEYPESLR		KYNU_YEAST	Kynureninase			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	81	Ace	1	72	Ace	2	28	Ace		
+Q03760	1	9	MEKDALEVR		PML39_YEAST	Pre-mRNA leakage protein 39			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	59	Ace	1	56	Ace	1	30	Ace		
+P53114	1	16	MEKESVYNLALKCAER		MED5_YEAST	Mediator of RNA polymerase II transcription subunit 5			?	?		1,2	100% Ac	100%	100%		?		N.I.	100%		2	100	Ace	1	58	Ace					
+P34240	1	6	MEKIPR		ZRT3_YEAST	Zinc-regulated transporter 3			?		?	1,3	partial Ac-	17%		16%						2	47	AcD3C13,Ace				2	31	AcD3C13		
+Q06708	1	17	MEKSIAKGLSDKLYEKR		VAC14_YEAST	Vacuole morphology and inheritance protein 14			?		?	1,3	100% Ac	100%		100%	?		100%	100%		3	60	Ace				1	28	Ace		
+P32838	1	9	MELDECLER		PP2A4_YEAST	Serine/threonine-protein phosphatase PP2A-like PPG1			?	?	?	1,2,3	partial Ac-	N.D.	53%	61%	?		N.I.	60%		1	51	Ace	1	28	Ace	2	24	AcD3C13,Ace		
+P40186	1	22	MELSSPSKKTTTSPINIPGGNR		PCL7_YEAST	PHO85 cyclin-7					?	3	N.D.			100%												1	29	Ace		
+P38770	1	10	MESFENLSIR		BRL1_YEAST	Nucleus export protein BRL1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	74	Ace	1	46	Ace	1	28	Ace		
+P53847	1	13	MESLFPNKGEIIR		DSL1_YEAST	Protein transport protein DSL1			?	?		1,2	100% Ac	100%	100%							1	81	Ace	1	42	Ace					
+P00812	1	13	METGPHYNYYKNR		ARGI_YEAST	Arginase			?	?	?	1,2,3	100% Ac	100%	100%	100%						3	56	Ace	3	71	Ace	1	26	Ace		
+P57743	1	15	METPLDLLKLNLDER		LSM3_YEAST	U6 snRNA-associated Sm-like protein LSm3			?	?	?	1,2,3	partial Ac-	94%	100%	95%	?		92%	N.D.		6	97	Ace	10	96	Ace	9	30	Ace		
+Q12318	1	8	MEVLKNIR		PSY3_YEAST	Platinum sensitivity protein 3			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	76	Ace	1	66	Ace	2	30	Ace		
+P38797	1	8	MFANVGFR		PP2C7_YEAST	Protein phosphatase 2C homolog 7, mitochondrial			?	?		1,2	100% free	N.D.	0%							1	33	AcD3C13	1	44	AcD3C13					
+Q03780	1	12	MFDGFSNNKGKR		YD239_YEAST	Uncharacterized protein YDR239C			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	85	Ace	3	60	Ace	3	29	Ace		
+P40348	1	11	MFEGFGPNKKR		RFC2_YEAST	Replication factor C subunit 2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	41	Ace	1	42	Ace	1	30	Ace		
+P32341	1	9	MFEIKLNDR		VPH2_YEAST	Vacuolar ATPase assembly integral membrane protein VPH2			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	0%		1	42	AcD3C13	1	49	AcD3C13	1	31	AcD3C13		
+P40971	1	15	MFESVNLDENSPEDR		LYS14_YEAST	Lysine biosynthesis regulatory protein LYS14		?	?	?	?	1,2,3	100% free	0%	0%	100%	?	?	0%	45%		1	51	AcD3C13	1	47	AcD3C13	1	23	Ace		
+P21951	2	16	MFGKKKNNGGSSTAR	M	DPOE_YEAST	DNA polymerase epsilon catalytic subunit A			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	39	Ace	1	42	Ace	1	30	Ace		
+Q08952	1	13	MFGVKDAIFKIKR		OXR1_YEAST	Oxidation resistance protein 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%		1	59	Ace	1	49	Ace	1	27	Ace		
+Q02630	1	6	MFGVSR		NU116_YEAST	Nucleoporin NUP116/NSP116			?	?		1,2	100% Ac	100%	100%							1	40	Ace	1	32	Ace					
+P14843	1	11	MFIKNDHAGDR		AROF_YEAST	Phospho-2-dehydro-3-deoxyheptonate aldolase, phenylalanine-inhibited			?	?	?	1,2,3	100% free	2%	0%	0%	?		0%	N.I.		1	70	AcD3C13	1	41	AcD3C13	1	30	AcD3C13		
+P18759	1	25	MFKIPGFGKAAANHTPPDMTNMDTR		SEC18_YEAST	Vesicular-fusion protein SEC18			?		?	1,3	100% Ac	100%		100%						1	30	Ace				1	27	Ace		
+P89886	1	7	MFKKFTR		TMA20_YEAST	Translation machinery-associated protein 20			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	97%		7	51	Ace	8	51	Ace	7	30	Ace		
+P38163	1	6	MFKKSR		SNI2_YEAST	Protein SNI2			?			1	100% Ac	100%								1	40	Ace								
+P32330	1	22	MFKSKTSTLSYDETPNSNEGDR		YKM1_YEAST	WD repeat-containing protein YKL121W					?	3	N.D.			100%	?		N.I.	100%								1	26	Ace		
+Q04062	1	15	MFNNHEIDTILSTLR		RPN9_YEAST	26S proteasome regulatory subunit RPN9		?	?		?	1,3	100% free	0%		95%						2	69	AcD3C13				2	29	Ace		
+P40892	1	25	MGVLENIVPGELYDANYDPDLLKIR		YJV8_YEAST	Putative acetyltransferase YJL218W				?		2	100% free		0%										1	30	AcD3C13					
+Q6Q547	1	13	MHLMYTLGPDGKR		NOP10_YEAST	H/ACA ribonucleoprotein complex subunit 3			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.D.	18%		4	64	AcD3C13	3	41	AcD3C13	3	30	AcD3C13		
+P27614	1	11	MIALPVEKAPR		CBPS_YEAST	Carboxypeptidase S		?	?		?	1,3	100% free	0%		51%	?	?	0%	78%		1	60	AcD3C13				2	28	AcD3C13,Ace		
+P32488	1	9	MIASEIFER		MBR3_YEAST	Protein MBR3		?	?		?	1,3	partial Ac-	14%		77%	?	?	14%	33%		1	67	AcD3C13				1	30	Ace		
+P19955	1	7	MIATPIR		RT31_YEAST	37S ribosomal protein YMR-31, mitochondrial			?			1	partial Ac-	23%								1	33	AcD3C13								
+P43636	1	7	MIEKDKR		ALG2_YEAST	Alpha-1,3-mannosyltransferase ALG2			?	?		1,2	100% free	0%	0%		?		N.I.	80%		1	53	AcD3C13	2	44	AcD3C13					
+Q6Q546	1	9	MIEVVVNDR		HUB1_YEAST	Ubiquitin-like modifier HUB1			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		27	84	AcD3C13	22	80	AcD3C13	19	30	AcD3C13		
+P38070	1	11	MIFSLDEELHR		KBN8_YEAST	Probable serine/threonine-protein kinase YBR028C		?		?	?	2,3	100% free		0%	100%	?	?	0%	47%					1	36	AcD3C13	1	29	Ace		
+Q08347	1	7	MIGAFKR		BDS1_YEAST	Alkyl/aryl-sulfatase BDS1					?	3	N.D.			0%												2	29	AcD3C13		
+P38081	1	6	MIGSLR		YBQ6_YEAST	Uncharacterized glycosyl hydrolase YBR056W			?	?	?	1,2,3	100% Ac	100%	100%	99%						1	35	Ace	1	34	Ace	1	30	Ace		
+Q12271	1	11	MIIFVSEEPER		INP53_YEAST	Inositol-1,4,5-trisphosphate 5-phosphatase 3			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	0%		1	74	AcD3C13	1	66	AcD3C13	1	30	AcD3C13		
+P22214	1	9	MIKSTLIYR		SEC22_YEAST	Protein transport protein SEC22			?	?	?	1,2,3	100% free	1%	1%	0%	?		0%	4%		2	64	AcD3C13	3	69	AcD3C13	3	29	AcD3C13		
+P47050	1	9	MINESVSKR		CUL8_YEAST	Cullin-8		?	?	?	?	1,2,3	partial Ac-	4%	0%	100%	?	?	2%	70%		1	48	AcD3C13	1	64	AcD3C13	2	30	Ace		
+P40080	1	8	MINEYVAR		YEV8_YEAST	Uncharacterized protein YER128W			?	?	?	1,2,3	100% free	0%	0%	N.D.	?		0%	N.D.		2	57	AcD3C13	3	62	AcD3C13	2	30	AcD3C13		
+P53218	1	12	MINGVYYNEISR		POP6_YEAST	Ribonucleases P/MRP protein subunit POP6			?	?		1,2	100% free	0%	0%							1	71	AcD3C13	2	74	AcD3C13					
+P25361	1	12	MIPAPLDASLLR		YCT3_YEAST	Uncharacterized protein YCR043C			?		?	1,3	100% free	0%		0%	?		N.I.	36%		2	56	AcD3C13				2	29	AcD3C13		
+Q12438	1	7	MIPSNKR		GLRX6_YEAST	Monothiol glutaredoxin-6			?		?	1,3	100% free	0%		0%	?		N.I.	17%		1	39	AcD3C13				1	30	AcD3C13		
+Q99186	1	11	MISGVLVYSSR		AP2M_YEAST	AP-2 complex subunit mu			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	0%		1	66	AcD3C13	1	49	AcD3C13	1	30	AcD3C13		
+Q08981	1	8	MISPSKKR		ACM1_YEAST	APC/C-CDH1 modulator 1			?		?	1,3	partial Ac-	89%		94%	?		85%	82%		1	35	Ace				1	29	Ace		
+P20107	1	8	MITGKELR		ZRC1_YEAST	Zinc/cadmium resistance protein			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		2	58	AcD3C13	3	60	AcD3C13	3	30	AcD3C13		
+Q12347	1	10	MIVDYEKDPR		HRT3_YEAST	F-box protein HRT3		?	?	?	?	1,2,3	100% free	0%	0%	29%	?	?	0%	36%		2	51	AcD3C13	1	49	AcD3C13	2	30	AcD3C13,Ace		
+P36007	1	15	MIVPTYGDVLDASNR		SRY1_YEAST	Threo-3-hydroxyaspartate ammonia-lyase		?	?	?	?	1,2,3	partial Ac-	6%	N.D.	19%	?		N.D.	22%		1	79	AcD3C13	1	70	AcD3C13	2	29	Ace,AcD3C13		
+P22139	1	6	MIVPVR		RPAB5_YEAST	DNA-directed RNA polymerases I, II, and III subunit RPABC5				?	?	2,3	100% free		0%	0%									2	36	AcD3C13	1	32	AcD3C13		
+A6ZMK5	1	11	MKAIKLTGHER		EIF3I_YEAS7	Eukaryotic translation initiation factor 3 subunit I			?			1	100% free	0%							P40217 (1-11)	1	53	AcD3C13								
+A6ZRW8	1	12	MKANGLDNDPAR		YNL5_YEAS7	Uncharacterized vacuolar membrane protein SCY_4679		?	?	?	?	1,2,3	100% free	0%	0%	62%	?		0%	N.D.	P53925 (1-12)	3	88	AcD3C13	2	58	AcD3C13	4	29	Ace		
+Q06644	1	5	MKDLR		PMT7_YEAST	Probable dolichyl-phosphate-mannose--protein mannosyltransferase 7					?	3	N.D.			100%	?		100%	N.I.								1	31	Ace		
+P04051	1	12	MKEVVVSETPKR		RPC1_YEAST	DNA-directed RNA polymerase III subunit RPC1			?	?	?	1,2,3	100% free	0%	0%	4%	?		0%	0%		3	56	AcD3C13	4	80	AcD3C13	3	29	AcD3C13		
+P38966	1	6	MKFEDR		YD089_YEAST	Uncharacterized protein YDR089W			?			1	100% free	0%								1	36	AcD3C13								
+P17442	1	10	MKFGKYLEAR		PHO81_YEAST	Phosphate system positive regulatory protein PHO81			?	?	?	1,2,3	partial Ac-	N.D.	46%	N.D.	?		0%	N.D.		1	57	AcD3C13	1	50	AcD3C13	1	30	AcD3C13		
+P41910	1	11	MKFIDELDIER		MAF1_YEAST	Repressor of RNA polymerase III transcription MAF1			?	?	?	1,2,3	100% free	0%	0%	6%	?		0%	N.I.		2	79	AcD3C13	2	81	AcD3C13	2	31	AcD3C13		
+P41940	1	13	MKGLILVGGYGTR		MPG1_YEAST	Mannose-1-phosphate guanyltransferase			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		35	126	AcD3C13	23	114	AcD3C13	31	28	AcD3C13		
+P53297	1	6	MKGNFR		PBP1_YEAST	PAB1-binding protein 1			?		?	1,3	partial Ac-	69%		74%						1	34	Ace				2	30	Ace		
+Q08831	1	20	MKHPYEEFPTGSKSPYNMSR		VTS1_YEAST	Protein VTS1		?	?	?	?	1,2,3	100% free	0%	0%	57%	?		N.I.	36%		1	47	AcD3C13	1	49	AcD3C13	2	26	AcD3C13,Ace		
+P33750	1	8	MKIKTIKR		DCA13_YEAST	Protein SOF1			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		2	62	AcD3C13	3	52	AcD3C13	1	21	AcD3C13		
+P41811	1	12	MKLDIKKTFSNR		COPB2_YEAST	Coatomer subunit beta'			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		5	79	AcD3C13	9	95	AcD3C13	5	27	AcD3C13		
+P38244	1	8	MKLKSVFR		YBS4_YEAST	Uncharacterized zinc metalloprotease YBR074W			?	?		1,2	100% free	0%	0%		?		0%	0%		2	64	AcD3C13	1	62	AcD3C13					
+Q12308	1	11	MKLLKDLLVDR		TFC8_YEAST	Transcription factor tau 60 kDa subunit			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		1	90	AcD3C13	2	64	AcD3C13	2	25	AcD3C13		
+P53622	1	13	MKMLTKFESKSTR		COPA_YEAST	Coatomer subunit alpha			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	N.D.		4	75	AcD3C13	6	78	AcD3C13	7	30	AcD3C13		
+P25635	1	16	MKSDFKFSNLLGTVYR		PWP2_YEAST	Periodic tryptophan protein 2					?	3	N.D.			0%												2	31	AcD3C13		
+A6ZRW3	1	7	MKSFITR		TOM70_YEAS7	Mitochondrial import receptor subunit TOM70			?	?	?	1,2,3	partial Ac-	15%	21%	N.D.	?		15%	16%	P07213 (1-7)	6	52	AcD3C13,Ace	3	50	AcD3C13,Ace	4	31	AcD3C13,Ace		
+P32787	1	8	MKSIFKVR		MG101_YEAST	Mitochondrial genome maintenance protein MGM101			?		?	1,3	100% Ac	100%		100%	?		98%	100%		1	57	Ace				1	28	Ace		
+Q3E841	1	13	MKSSIPITEVLPR		YN034_YEAST	Uncharacterized protein YNR034W-A			?	?	?	1,2,3	100% free	0%	0%	2%	?	?	0%	16%		4	41	AcD3C13	3	53	AcD3C13	5	29	AcD3C13		
+A6ZKM4	1	14	MKSTFKSEYPFEKR		ATG8_YEAS7	Autophagy-related protein 8			?	?	?	1,2,3	partial Ac-	15%	15%	16%	?		13%	N.D.	P38182 (1-14)	5	78	AcD3C13	4	79	AcD3C13	5	30	AcD3C13,Ace		
+P25616	1	15	MKTIIISDFDETITR		YCQ5_YEAST	UPF0655 protein YCR015C				?		2	100% free		0%		?	?	0%	9%					1	81	AcD3C13					
+Q12334	1	10	MKTNKKISKR		SCM3_YEAST	Protein SCM3			?	?	?	1,2,3	partial Ac-	96%	100%	100%	?		93%	91%		2	50	Ace	1	35	Ace	2	25	Ace		
+P47048	1	9	MKVDLPESR		YJE9_YEAST	Uncharacterized protein YJL049W			?		?	1,3	100% free	0%		1%	?	?	0%	35%		1	44	AcD3C13				1	30	AcD3C13		
+P04449	1	17	MKVEIDSFSGAKIYPGR		RL24A_YEAST	60S ribosomal protein L24-A			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		12	106	AcD3C13	14	73	AcD3C13	14	30	AcD3C13		
+P47173	1	15	MKVEKSSKGLEVLVR		YJ9J_YEAST	Uncharacterized protein YJR142W			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		1	47	AcD3C13	4	94	AcD3C13	2	25	AcD3C13		
+P24000	1	17	MKVEVDSFSGAKIYPGR		RL24B_YEAST	60S ribosomal protein L24-B			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		16	114	AcD3C13	21	107	AcD3C13	17	30	AcD3C13		
+Q06549	1	9	MKVGGIEDR		CDD_YEAST	Cytidine deaminase			?	?	?	1,2,3	100% free	0%	0%	0%	?	?	0%	10%		2	66	AcD3C13	1	66	AcD3C13	2	30	AcD3C13		
+Q07923	1	11	MKVGIIMGSVR		LOT6_YEAST	NAD(P)H-dependent FMN reductase LOT6			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		4	93	AcD3C13	5	83	AcD3C13	4	29	AcD3C13		
+P33200	1	8	MKVKKSTR		PDR3_YEAST	Transcription factor PDR3			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		2	47	AcD3C13	1	47	AcD3C13	1	25	AcD3C13		
+P47076	1	7	MKVLEER		RPC9_YEAST	DNA-directed RNA polymerase III subunit RPC9			?	?	?	1,2,3	100% free	0%	0%	0%	?	?	0%	12%		3	56	AcD3C13	2	63	AcD3C13	2	30	AcD3C13		
+P40363	1	13	MKVVKEFSVCGGR		SFGH_YEAST	S-formylglutathione hydrolase			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		3	80	AcD3C13	5	78	AcD3C13	4	30	AcD3C13		
+P12398	1	10	MLAAKNILNR		HSP77_YEAST	Heat shock protein SSC1, mitochondrial			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	71	Ace	1	66	Ace	2	30	Ace		
+P16387	1	8	MLAASFKR		ODPA_YEAST	Pyruvate dehydrogenase E1 component subunit alpha, mitochondrial			?		?	1,3	100% Ac	100%		100%	?		N.I.	99%		1	47	Ace				1	31	Ace		
+P39676	1	7	MLAEKTR		FHP_YEAST	Flavohemoprotein			?	?	?	1,2,3	100% free	0%	0%	0%	?	?	0%	5%		9	59	AcD3C13	7	59	AcD3C13	11	30	AcD3C13		
+Q12207	1	10	MLALADNILR		NCE2_YEAST	Non-classical export protein 2			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		1	86	AcD3C13	2	65	AcD3C13	1	30	AcD3C13		
+P32523	1	11	MLCAISGKVPR		PRP19_YEAST	Pre-mRNA-splicing factor 19			?	?	?	1,2,3	partial Ac-	73%	75%	76%	?		70%	66%		3	69	AcD3C13,Ace	1	59	Ace	3	30	Ace		
+P15873	1	14	MLEAKFEEASLFKR		PCNA_YEAST	Proliferating cell nuclear antigen			?	?	?	1,2,3	100% free	1%	0%	0%	?		0%	0%		5	103	AcD3C13	6	89	AcD3C13	2	30	AcD3C13		
+P38349	1	7	MLEALFR		UBX7_YEAST	UBX domain-containing protein 7			?	?	?	1,2,3	100% free	0%	0%	9%	?		0%	N.I.		2	42	AcD3C13	2	52	AcD3C13	2	31	AcD3C13,Ace		
+Q07878	1	12	MLESLAANLLNR		VPS13_YEAST	Vacuolar protein sorting-associated protein 13			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		1	71	AcD3C13	1	46	AcD3C13	2	30	AcD3C13		
+P34077	1	6	MLETLR		NIC96_YEAST	Nucleoporin NIC96		?	?		?	1,3	100% free	0%		44%	?	?	0%	13%		1	53	AcD3C13				2	30	AcD3C13,Ace		
+P33327	1	8	MLFDNKNR		DHE2_YEAST	NAD-specific glutamate dehydrogenase			?	?	?	1,2,3	100% free	0%	0%	N.D.	?		N.I.	38%		3	54	AcD3C13	2	46	AcD3C13	3	30	AcD3C13,Ace		
+P53278	1	7	MLFNINR		YG3A_YEAST	Uncharacterized protein YGR130C		?	?	?	?	1,2,3	100% free	0%	0%	50%	?	?	0%	48%		3	47	AcD3C13	4	58	AcD3C13	4	30	Ace,AcD3C13		
+A6ZZE9	1	7	MLGNLLR		LST4_YEAS7	Protein LST4			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	89%	P34239 (1-7)	1	44	Ace	2	51	Ace	1	30	Ace		
+P40009	1	9	MLIENTNDR		YND1_YEAST	Golgi apyrase			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		2	57	AcD3C13	2	58	AcD3C13	2	30	AcD3C13		
+P47133	1	7	MLKDLVR		EMC2_YEAST	ER membrane protein complex subunit 2			?	?	?	1,2,3	100% free	0%	0%	0%	?	?	0%	15%		4	59	AcD3C13	1	59	AcD3C13	2	28	AcD3C13		
+P29366	1	10	MLKNFKLSKR		BEM1_YEAST	Bud emergence protein 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		4	69	Ace	2	76	Ace	3	26	Ace		
+P40549	1	8	MLKSLKSR		MNT3_YEAST	Alpha-1,3-mannosyltransferase MNT3			?			1	100% free	0%			?	?	0%	24%		2	54	AcD3C13								
+P25374	1	8	MLKSTATR		NFS1_YEAST	Cysteine desulfurase, mitochondrial					?	3	N.D.			100%												1	31	Ace		
+P38759	1	14	MLLLALSDAHIPDR		PEP11_YEAST	Vacuolar protein sorting-associated protein 29					?	3	N.D.			0%	?		0%	0%								1	30	AcD3C13		
+P40012	1	11	MLLPLTKLKPR		PPOX_YEAST	Protoporphyrinogen oxidase			?		?	1,3	100% free	0%		0%	?		0%	N.I.		1	32	AcD3C13				1	19	AcD3C13		
+P38069	1	6	MLLTKR		TTP1_YEAST	Protein TTP1			?		?	1,3	100% free	0%		0%	?		N.I.	0%		1	35	AcD3C13				1	27	AcD3C13		
+Q03290	1	20	MLMDEYEENKDMCPICKTDR		TFB3_YEAST	RNA polymerase II transcription factor B subunit 3					?	3	N.D.			100%												1	19	Ace		
+Q08745	1	8	MLMPKEDR		RS10A_YEAST	40S ribosomal protein S10-A			?	?	?	1,2,3	100% free	0%	0%	5%	?		0%	N.D.		16	63	AcD3C13	17	56	AcD3C13	21	30	AcD3C13		
+P32833	1	21	MLNGEDFVEHNDILSSPAKSR		ORC2_YEAST	Origin recognition complex subunit 2					?	3	N.D.			100%												1	28	Ace		
+P07244	1	12	MLNILVLGNGAR		PUR2_YEAST	Bifunctional purine biosynthetic protein ADE5,7			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		3	91	AcD3C13	3	99	AcD3C13	3	29	AcD3C13		
+Q12461	1	6	MLPEKR		PTPA2_YEAST	Serine/threonine-protein phosphatase 2A activator 2					?	3	N.D.			0%												1	31	AcD3C13		
+P38071	1	7	MLPTFKR		ETR1_YEAST	Enoyl-[acyl-carrier protein] reductase [NADPH, B-specific], mitochondrial			?			1	100% Ac	100%			?		100%	N.I.		2	40	Ace								
+P25655	1	7	MLSATYR		NOT1_YEAST	General negative regulator of transcription subunit 1			?			1	100% Ac	100%								1	43	Ace								
+Q12505	1	11	MLSDCLLNNFR		SKS1_YEAST	Serine/threonine-protein kinase SKS1					?	3	N.D.			0%	?		N.I.	46%								1	29	AcD3C13		
+P38084	1	23	MLSSEDFGSSGKKETSPDSISIR		BAP2_YEAST	Leu/Val/Ile amino-acid permease					?	3	N.D.			100%	?		N.D.	N.I.								1	29	Ace		
+P33749	1	12	MLVFGPNSSFVR		MSN4_YEAST	Zinc finger protein MSN4			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	68	Ace	1	43	Ace	1	30	Ace		
+Q12245	1	8	MLVKTISR		POC4_YEAST	Proteasome chaperone 4			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		3	62	AcD3C13	3	65	AcD3C13	4	27	AcD3C13		
+P28778	1	10	MLYELIGLVR		RT06_YEAST	37S ribosomal protein MRP17, mitochondrial				?	?	2,3	100% free		0%	0%	?		0%	0%					2	82	AcD3C13	1	29	AcD3C13		
+A6ZMA9	1	17	MMAKNNKTTEAKMSKKR		ERB1_YEAS7	Ribosome biogenesis protein ERB1					?	3	N.D.			100%	?	?	32%	88%	Q04660 (1-17)							2	30	Ace		
+P32345	1	12	MMDLDKIIASLR		PP4C_YEAST	Serine/threonine-protein phosphatase 4 catalytic subunit			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	0%		2	51	AcD3C13	3	57	AcD3C13	2	30	AcD3C13		
+P25631	1	16	MNANIWVAASDGNLDR		YCU1_YEAST	Ankyrin repeat-containing protein YCR051W				?		2	100% Ac		100%										1	120	Ace					
+A6ZT19	1	17	MNDYHLEDTTSELEALR		UBA4_YEAS7	Adenylyltransferase and sulfurtransferase UBA4			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%	B3LSM6 (1-17)^AB5VK45 (1-17)^AP38820 (1-17)	5	105	Ace	4	76	Ace	3	25	Ace		
+A7A1U4	1	14	MNEADVTKFVNNAR		ATG17_YEAS7	Autophagy-related protein 17			?	?		1,2	100% Ac	100%	100%		?		100%	100%	Q06410 (1-14)	1	37	Ace	1	56	Ace					
+P47163	1	9	MNEDLFYDR		YJ99_YEAST	Uncharacterized protein YJR129C			?	?	?	1,2,3	partial Ac-	96%	100%	95%	?		94%	100%		1	41	Ace	1	54	Ace	1	22	Ace		
+P14736	1	14	MNEDLPKEYFELIR		RAD4_YEAST	DNA repair protein RAD4			?	?		1,2	100% Ac	100%	N.D.		?		100%	100%		2	61	Ace	1	50	Ace					
+Q08581	1	10	MNEVPTTPVR		SLK19_YEAST	Kinetochore protein SLK19			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	36	Ace	1	35	Ace	1	30	Ace		
+P33891	1	13	MNGIDDLLNINDR		TIP20_YEAST	Protein transport protein TIP20			?	?	?	1,2,3	100% Ac	100%	100%	100%						1	48	Ace	1	69	Ace	1	29	Ace		
+P40008	1	18	MNGLVLGATGLCGGGFLR		FMP52_YEAST	Protein FMP52, mitochondrial			?		?	1,3	100% Ac	100%		100%	?		100%	100%		1	96	Ace				2	30	Ace		
+P38746	1	12	MNIGGGKFLLGR		YLF2_YEAST	Putative GTP-binding protein YLF2			?		?	1,3	100% Ac	100%		100%						1	50	Ace				1	30	Ace		
+Q01590	1	6	MNIKDR		SED5_YEAST	Integral membrane protein SED5				?	?	2,3	partial Ac-		83%	79%	?		70%	80%					1	37	Ace	2	31	Ace,AcD3C13		
+P38812	1	11	MNISGTLNTLR		YHQ0_YEAST	UPF0660 protein YHR100C, mitochondrial					?	3	N.D.			100%	?		N.I.	100%								1	31	Ace		
+P40479	1	9	MNIYTSPTR		SDP1_YEAST	Dual-specificity protein phosphatase SDP1					?	3	N.D.			100%												1	29	Ace		
+P52867	1	19	MNKEHLLKVDPIPDVTIKR		PMT5_YEAST	Dolichyl-phosphate-mannose--protein mannosyltransferase 5					?	3	N.D.			100%												1	27	Ace		
+P38854	1	22	MNKFDEFIESNEKDLDVDTSTR		YHV9_YEAST	Uncharacterized protein YHR159W				?	?	2,3	100% Ac		100%	100%	?		N.I.	N.D.					1	39	Ace	1	26	Ace		
+Q12420	1	16	MNKTENLSIEETNEIR		SNU66_YEAST	66 kDa U4/U6.U5 small nuclear ribonucleoprotein component			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	89	Ace	2	111	Ace	2	29	Ace		
+P19736	1	7	MNLLETR		PRP9_YEAST	Pre-mRNA-splicing factor PRP9			?	?	?	1,2,3	100% Ac	100%	100%	N.D.	?		100%	N.I.		1	48	Ace	1	45	Ace	2	30	Ace		
+Q99332	1	7	MNLLIDR		HPH1_YEAST	Protein HPH1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		1	68	Ace	1	67	Ace	1	30	Ace		
+P10961	1	20	MNNAANTGTTNESNVSDAPR		HSF_YEAST	Heat shock factor protein			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		5	94	Ace	4	72	Ace	2	23	Ace		
+Q03327	1	12	MNNNNVTEATSR		UGO1_YEAST	Mitochondrial fusion and transport protein UGO1				?	?	2,3	100% Ac		100%	100%	?		100%	100%					1	34	Ace	4	26	Ace		
+P42939	1	10	MNNNVEELLR		MVB12_YEAST	Multivesicular body sorting factor 12			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	75	Ace	3	62	Ace	3	29	Ace		
+P53110	1	12	MNNSIITDDEVR		YGP9_YEAST	Uncharacterized protein YGL159W			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	85	Ace	2	89	Ace	2	27	Ace		
+P06838	1	20	MNNTDPTSFESILAGVAKLR		RAD10_YEAST	DNA repair protein RAD10					?	3	N.D.			100%												1	30	Ace		
+Q03707	1	23	MNSDLEYLEDGFDPNSMKVATLR		SRC1_YEAST	Protein SRC1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	58	Ace	1	91	Ace	1	26	Ace		
+P36097	1	12	MNSDTNAFKDIR		TTI1_YEAST	TEL2-interacting protein 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%		1	56	Ace	1	45	Ace	1	29	Ace		
+P25356	1	13	MNSIINAASKVLR		BPH1_YEAST	Beige protein homolog 1			?		?	1,3	100% Ac	100%		100%						1	80	Ace				1	30	Ace		
+P33122	1	7	MNSILDR		TYE7_YEAST	Serine-rich protein TYE7			?		?	1,3	100% Ac	100%		100%	?		100%	100%		1	42	Ace				2	30	Ace		
+P17106	1	21	MNSLANNNKLSTEDEEIHSAR		CBF1_YEAST	Centromere-binding protein 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.D.	93%		3	83	Ace	2	64	Ace	4	27	Ace		
+P53046	1	9	MNSNELDLR		ROM1_YEAST	RHO1 GDP-GTP exchange protein 1			?		?	1,3	100% Ac	100%		100%	?		100%	100%		1	35	Ace				2	28	Ace		
+Q06098	1	12	MNSTPPTSPVTR		ISR1_YEAST	Serine/threonine-protein kinase ISR1			?			1	100% Ac	100%								1	38	Ace								
+Q00246	1	8	MNTLLFKR		RHO4_YEAST	GTP-binding protein RHO4			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	68	Ace	2	68	Ace	2	30	Ace		
+P13045	1	13	MNTNVPIFSSPVR		GAL3_YEAST	Protein GAL3			?		?	1,3	100% Ac	100%		100%						1	40	Ace				1	30	Ace		
+P53305	1	7	MNVPKAR		RT27_YEAST	Mitochondral 37S ribosomal protein S27				?	?	2,3	100% Ac		100%	88%	?		85%	84%					1	46	Ace	4	30	Ace,AcD3C13		
+P50874	1	11	MNVTTPEVAFR		ORC5_YEAST	Origin recognition complex subunit 5			?			1	100% Ac	100%			?		N.D.	100%		1	36	Ace								
+Q00916	1	14	MNYNLSKYPDDVSR		RU17_YEAST	U1 small nuclear ribonucleoprotein 70 kDa homolog			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		99%	100%		1	83	Ace	1	54	Ace	1	27	Ace		
+Q99181	1	19	MNYSADSGNTVYVGNIDPR		HSH49_YEAST	Protein HSH49			?	?		1,2	100% Ac	100%	100%		?		100%	N.I.		1	27	Ace	1	38	Ace					
+Q05911	1	14	MPDYDNYTTPLSSR		PUR8_YEAST	Adenylosuccinate lyase			?	?	?	1,2,3	100% free	0%	0%	0%						1	49	AcD3C13	1	29	AcD3C13	1	26	AcD3C13		
+P00950	1	8	MPKLVLVR		PMG1_YEAST	Phosphoglycerate mutase 1			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	0%		1	43	AcD3C13	1	30	AcD3C13	2	25	AcD3C13		
+P26782	1	8	MSDAVTIR		RS24_YEAST	40S ribosomal protein S24		?	?	?	?	1,2,3	100% free	0%	0%	14%	?		N.I.	20%		1	39	AcD3C13	1	46	AcD3C13	1	31	AcD3C13		
+A6ZQX9	1	9	MSDEAKEKR		CHZ1_YEAS7	Histone H2A.Z-specific chaperone CHZ1		?	?		?	1,3	partial Ac-	10%		84%	?	?	10%	65%	P40019 (1-9)	1	40	AcD3C13				2	30	Ace		
+Q9P305	1	11	MSEDLSPTSSR		IGO2_YEAST	Protein IGO2					?	3	N.D.			100%												1	26	Ace		
+P06169	1	13	MSEITLGKYLFER		PDC1_YEAST	Pyruvate decarboxylase isozyme 1		?		?	?	2,3	100% free		0%	19%					P16467 (1-13)^AP26263 (1-13)				2	75	AcD3C13	4	30	Ace,AcD3C13		
+P20081	1	13	MSEVIEGNVKIDR		FKBP_YEAST	FK506-binding protein 1		?	?		?	1,3	100% free	2%		72%	?	?	0%	12%		1	84	AcD3C13				1	30	Ace		
+P37303	1	18	MTEFELPPKYITAANDLR		GLY1_YEAST	Low specificity L-threonine aldolase		?	?	?	?	1,2,3	100% free	0%	0%	100%	?		N.I.	23%		1	41	AcD3C13	2	43	AcD3C13	4	30	Ace		
+P38747	1	19	MTGMESGENLENMEDILAR		OTU2_YEAST	OTU domain-containing protein 2					?	3	N.D.			100%												1	20	Ace		
+P07255	1	12	MTIAPITGTIKR		COX9_YEAST	Cytochrome c oxidase subunit 7A					?	3	N.D.			0%	?	?	0%	9%								1	27	AcD3C13		
+A6ZUA1	1	11	MTKEEIADKKR		DBP3_YEAS7	ATP-dependent RNA helicase DBP3					?	3	N.D.			97%	?		N.I.	76%	P20447 (1-11)							1	30	Ace		
+Q02950	1	9	MTLAELLGR		RT51_YEAST	37S ribosomal protein MRP51, mitochondrial			?		?	1,3	100% free	0%		0%	?		0%	0%		1	39	AcD3C13				1	30	AcD3C13		
+P48415	1	8	MTPEAKKR		SEC16_YEAST	COPII coat assembly protein SEC16			?	?	?	1,2,3	partial Ac-	3%	4%	4%	?	?	0%	50%		4	66	AcD3C13	3	60	AcD3C13	3	29	AcD3C13		
+P32485	1	9	MTTNEEFIR		HOG1_YEAST	Mitogen-activated protein kinase HOG1					?	3	N.D.			100%	?		N.I.	60%								1	28	Ace		
+P05750	1	9	MVALISKKR		RS3_YEAST	40S ribosomal protein S3		?	?		?	1,3	partial Ac-	24%		35%	?	?	23%	78%		2	63	AcD3C13,Ace				1	23	AcD3C13		
+P40483	1	13	MVGSKDIDLFNLR		YIK8_YEAST	Putative zinc metalloproteinase YIL108W				?		2	100% free		0%										1	44	AcD3C13					
+Q3E834	1	8	MVLFGLGR		YOS1_YEAST	Protein transport protein YOS1			?		?	1,3	100% free	0%		0%						1	42	AcD3C13				1	30	AcD3C13		
+P39010	1	10	MVNELENVPR		AKR1_YEAST	Palmitoyltransferase AKR1					?	3	N.D.			100%	?	?	2%	93%								1	30	Ace		
+P52286	1	15	MVTSNVVLVSGEGER		SKP1_YEAST	Suppressor of kinetochore protein 1		?	?	?	?	1,2,3	100% free	0%	0%	40%	?	?	0%	34%		1	65	AcD3C13	1	100	AcD3C13	1	30	AcD3C13		
+Q12236	1	12	MYFDKDNSMSPR		KOK0_YEAST	Probable serine/threonine-protein kinase YOL100W		?	?	?	?	1,2,3	100% free	0%	0%	100%	?	?	0%	88%		1	68	AcD3C13	2	58	AcD3C13	1	23	Ace		
+P34163	1	8	MYFPFLGR		TGL1_YEAST	Sterol esterase TGL1			?	?	?	1,2,3	partial Ac-	32%	N.D.	37%						1	34	AcD3C13	1	46	AcD3C13	1	30	AcD3C13		
+P52960	1	13	MYFTDESSPAMNR		PIP2_YEAST	Peroxisome proliferation transcriptional regulator		?	?		?	1,3	100% free	0%		82%	?	?	0%	43%		1	63	AcD3C13				1	20	Ace		
+Q12488	1	15	MYGDLGNKLVLEAKR		PSF1_YEAST	DNA replication complex GINS protein PSF1					?	3	N.D.			0%	?		N.I.	22%								2	29	AcD3C13		
+P36166	1	18	MYNSIYGSPFPKINPKVR		PXL1_YEAST	Paxillin-like protein 1				?	?	2,3	100% Ac		100%	100%									1	45	Ace	1	30	Ace		
+P40064	1	9	MYSTPLKKR		NU157_YEAST	Nucleoporin NUP157			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	49	Ace	3	49	Ace	1	30	Ace		
+Q03764	1	15	MYTNYSLTSSDAMPR		EKI1_YEAST	Ethanolamine kinase		?	?		?	1,3	partial Ac-	73%		100%	?	?	53%	85%		1	65	Ace				1	22	Ace		
+P05986	1	12	MYVDPMNNNEIR		KAPC_YEAST	cAMP-dependent protein kinase type 3		?	?	?	?	1,2,3	100% free	0%	0%	84%	?	?	0%	56%		1	71	AcD3C13	3	41	AcD3C13	3	24	Ace,AcD3C13		
+P21524	1	6	MYVYKR		RIR1_YEAST	Ribonucleoside-diphosphate reductase large chain 1			?	?	?	1,2,3	partial Ac-	N.D.	84%	84%	?		83%	80%		5	48	Ace,AcD3C13	8	47	Ace,AcD3C13	5	31	AcD3C13,Ace		
+Q05933	2	16	PAYHSTFPVDPNTDR	M	ARPC3_YEAST	Actin-related protein 2/3 complex subunit 3			?		?	1,3	100% free	0%		0%						1	52	AcD3C13				2	28	AcD3C13		
+Q05911	2	14	PDYDNYTTPLSSR	M	PUR8_YEAST	Adenylosuccinate lyase			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	0%		4	59	AcD3C13	4	54	AcD3C13	3	28	AcD3C13		
+P36029	2	12	PEYTLLADNIR	M	TPO5_YEAST	Polyamine transporter TPO5			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	0%		1	59	AcD3C13	1	35	AcD3C13	1	30	AcD3C13		
+Q6Q560	2	9	PGFTAPTR	M	ISD11_YEAST	Protein ISD11			?	?		1,2	100% free	0%	0%		?		N.I.	0%		1	32	AcD3C13	1	34	AcD3C13					
+P53438	2	16	PIGNPINTNDIKSNR	M	SOK2_YEAST	Protein SOK2			?	?	?	1,2,3	partial Ac-	3%	0%	0%	?		0%	0%		1	74	AcD3C13	2	77	AcD3C13	1	30	AcD3C13		
+Q99190	2	8	PITIKSR	M	TSC13_YEAST	Enoyl reductase TSC13			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		1	45	AcD3C13	2	47	AcD3C13	1	26	AcD3C13		
+P00950	2	8	PKLVLVR	M	PMG1_YEAST	Phosphoglycerate mutase 1			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		58	63	AcD3C13	60	63	AcD3C13	48	15	AcD3C13		
+Q06817	2	9	PLMSNSER	M	SYG2_YEAST	Glycyl-tRNA synthetase 2					?	3	N.D.			0%	?		0%	0%								2	29	AcD3C13		
+P01120	2	9	PLNKSNIR	M	RAS2_YEAST	Ras-like protein 2			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		3	59	AcD3C13	1	63	AcD3C13	2	28	AcD3C13		
+P11978	2	10	PNDNKTPNR	M	SIR4_YEAST	Regulatory protein SIR4				?	?	2,3	100% free		0%	0%	?		N.I.	0%					1	34	AcD3C13	1	30	AcD3C13		
+P13186	2	16	PNPNTADYLVNPNFR	M	KIN2_YEAST	Serine/threonine-protein kinase KIN2				?	?	2,3	100% free		0%	0%									1	47	AcD3C13	1	30	AcD3C13		
+Q06137	2	24	PNVLSDDEELLNGLGSEIMKPSR	M	YL345_YEAST	Putative 6-phosphofructo-2-kinase/fructose-2,6-biphosphatase YLR345W			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	0%		2	76	AcD3C13	1	54	AcD3C13	3	29	AcD3C13		
+P36000	2	7	PPLDKR	M	AP1B1_YEAST	AP-1 complex subunit beta-1				?	?	2,3	100% free		0%	0%									1	33	AcD3C13	2	29	AcD3C13		
+A6ZRZ0	2	9	PPNSKSKR	M	NST1_YEAS7	Stress response protein NST1			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%	P53935 (2-9)	1	45	AcD3C13	2	57	AcD3C13	1	28	AcD3C13		
+P40024	2	11	PPVSASKAKR	M	ARB1_YEAST	ABC transporter ATP-binding protein ARB1			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		2	58	AcD3C13	2	65	AcD3C13	2	26	AcD3C13		
+P40563	2	12	PSEVTPKVPER	M	YIS3_YEAST	Uncharacterized protein YIR003W			?			1	100% free	0%								1	44	AcD3C13								
+P40060	2	15	PSKDPESVIDKEIR	M	IES5_YEAST	Ino eighty subunit 5			?	?	?	1,2,3	partial Ac-	4%	0%	N.D.	?		0%	4%		1	74	AcD3C13	2	83	AcD3C13	1	30	AcD3C13		
+A6ZQK9	2	9	PSKNSINR	M	ALB1_YEAS7	Ribosome biogenesis protein ALB1			?		?	1,3	100% free	0%		0%					P47019 (2-9)	2	58	AcD3C13				1	30	AcD3C13		
+P09880	2	9	PSPYDGKR	M	TRNL_YEAST	tRNA ligase				?	?	2,3	100% free		0%	0%									1	32	AcD3C13	1	31	AcD3C13		
+Q12256	2	15	PSSLTKTESNSDPR	M	TPO4_YEAST	Polyamine transporter 4			?	?	?	1,2,3	100% free	0%	0%	0%						1	67	AcD3C13	3	54	AcD3C13	2	30	AcD3C13		
+P46655	2	23	PSTLTINGKAPIVAYAELIAAR	M	SYEC_YEAST	Glutamyl-tRNA synthetase, cytoplasmic			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	0%		5	49	AcD3C13	6	66	AcD3C13	5	25	AcD3C13		
+P38689	2	15	PTNSIKLLAPDVHR	M	KPR3_YEAST	Ribose-phosphate pyrophosphokinase 3			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.D.	N.I.		1	63	AcD3C13	2	53	AcD3C13	1	27	AcD3C13		
+P32771	2	40	SAATVGKPIKCIAAVAYDAKKPLSVEEITVDAPKAHEVR	M	FADH_YEAST	S-(hydroxymethyl)glutathione dehydrogenase					?	3	N.D.			100%												1	25	Ace		
+Q05942	2	18	SAGDISAINIKSVKKNR	M	RSA3_YEAST	Ribosome assembly protein 3			?	?	?	1,2,3	N.D.	N.D.	N.D.	50%	?		N.D.	26%		1	89	Ace	2	64	AcD3C13,Ace	2	26	Ace		
+A6ZT99	2	21	SAIPENANVTVLNKNEKKAR	M	NACA_YEAS7	Nascent polypeptide-associated complex subunit alpha			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		98%	95%	P38879 (2-21)	4	97	Ace	5	97	Ace	8	28	Ace		
+P02293	2	33	SAKAEKKPASKAPAEKKPAAKKTSTSTDGKKR	M	H2B1_YEAST	Histone H2B.1			?	?	?	1,2,3	N.D.	N.D.	N.D.	N.D.	?		100%	N.D.		1	94	Ace	2	69	Ace	3	18	Ace		
+Q8TGJ3	2	8	SALFNFR	M	TM167_YEAST	Transmembrane protein 167 homolog			?	?	?	1,2,3	100% free	2%	0%	0%						1	56	AcD3C13	1	45	AcD3C13	1	30	AcD3C13		
+P32337	2	10	SALPEEVNR	M	IMB3_YEAST	Importin subunit beta-3			?	?	?	1,2,3	100% Ac	100%	100%	100%						1	31	Ace	1	45	Ace	1	30	Ace		
+P47142	2	16	SALPPVYSFPPLYTR	M	VPS25_YEAST	Vacuolar protein-sorting-associated protein 25				?		2	100% Ac		100%										1	38	Ace					
+Q12159	2	22	SANLDKSLDEIIGSNKAGSNR	M	YRA1_YEAST	RNA annealing protein YRA1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	71	Ace	5	97	Ace	5	30	Ace		
+P53725	2	14	SANNGVTGKLSSR	M	MPP6_YEAST	M-phase phosphoprotein 6 homolog			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	56	Ace	1	57	Ace	1	30	Ace		
+P32835	2	31	SAPAANGEVPTFKLVLVGDGGTGKTTFVKR	M	GSP1_YEAST	GTP-binding nuclear protein GSP1/CNR1			?	?		1,2	100% Ac	100%	100%		?		100%	N.I.		1	39	Ace	1	33	Ace					
+Q06449	2	8	SASLINR	M	PIN3_YEAST	[PSI+] inducibility protein 3			?	?		1,2	100% Ac	100%	100%		?		100%	100%		2	50	Ace	2	50	Ace					
+P53281	2	8	SASLVNR	M	LSB1_YEAST	LAS seventeen-binding protein 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		2	52	Ace	2	64	Ace	3	30	Ace		
+P47093	2	12	SATLKDYLNKR	M	LSM8_YEAST	U6 snRNA-associated Sm-like protein LSm8			?	?		1,2	100% Ac	99%	100%		?		100%	97%		1	68	Ace	1	66	Ace					
+Q96VH4	2	14	SAVATYLKTLTAR	M	HBN1_YEAST	Putative nitroreductase HBN1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	92	Ace	2	71	Ace	4	28	Ace		
+P21825	2	27	SAVGPGSNAGASVNGGSATAIATLLR	M	SEC62_YEAST	Translocation protein SEC62				?	?	2,3	100% Ac		100%	100%									1	38	Ace	1	30	Ace		
+P26782	2	8	SDAVTIR	M	RS24_YEAST	40S ribosomal protein S24			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		12	70	Ace	8	70	Ace	10	30	Ace		
+A6ZQX9	2	9	SDEAKEKR	M	CHZ1_YEAS7	Histone H2A.Z-specific chaperone CHZ1			?	?	?	1,2,3	partial Ac-	97%	95%	92%	?		100%	100%	P40019 (2-9)	3	56	Ace	8	63	AcD3C13,Ace	9	30	Ace		
+Q04235	2	16	SDETMPVEFLVSDKR	M	TYW2_YEAST	tRNA wybutosine-synthesizing protein 2					?	3	N.D.			100%												1	29	Ace		
+P42936	2	13	SDGTLFTDLKER	M	YG4D_YEAST	Putative elongation factor 1 gamma homolog			?			1	100% Ac	100%								1	46	Ace								
+Q08422	2	12	SDINEIEIPSR	M	YO052_YEAST	AN1-type zinc finger protein YOR052C			?	?	?	1,2,3	100% Ac	100%	100%	100%						1	77	Ace	1	37	Ace	1	30	Ace		
+P33307	2	25	SDLETVAKFLAESVIASTAKTSER	M	CSE1_YEAST	Importin alpha re-exporter				?		2	100% Ac		100%										1	52	Ace					
+Q06205	2	32	SDMLPLATYSLNVEPYSPTPALNFKIPVTIR	M	FKBP4_YEAST	FK506-binding protein 4					?	3	N.D.			100%												1	28	Ace		
+P40462	2	20	SDNLLSLENPVVPSHYELR	M	TM108_YEAST	Protein TMA108			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	109	Ace	2	98	Ace	4	30	Ace		
+P32602	2	10	SDPVELLKR	M	SEC17_YEAST	Alpha-soluble NSF attachment protein			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		2	58	Ace	2	61	Ace	2	29	Ace		
+P32832	2	17	SDSEGGLASEVEHEKR	M	RSC7_YEAST	Chromatin structure-remodeling complex subunit RSC7			?		?	1,3	100% Ac	100%		100%						2	110	Ace				1	28	Ace		
+Q12267	2	9	SDSPLSKR	M	SMC4_YEAST	Structural maintenance of chromosomes protein 4			?	?		1,2	100% Ac	100%	100%		?		100%	N.I.		1	47	Ace	1	47	Ace					
+Q08647	2	11	SDSSEATVKR	M	PUS7_YEAST	Multisubstrate pseudouridine synthase 7					?	3	N.D.			100%												1	30	Ace		
+P53112	2	9	SDVVSKDR	M	PEX14_YEAST	Peroxisomal membrane protein PEX14			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%		1	40	Ace	1	57	Ace	1	31	Ace		
+O14467	2	13	SDWDTNTIIGSR	M	MBF1_YEAST	Multiprotein-bridging factor 1			?	?	?	1,2,3	100% Ac	100%	100%	100%						1	33	Ace	1	60	Ace	1	28	Ace		
+P53267	2	12	SEDKAKLGTTR	M	DAM1_YEAST	DASH complex subunit DAM1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	57	Ace	1	40	Ace	1	30	Ace		
+Q9P305	2	11	SEDLSPTSSR	M	IGO2_YEAST	Protein IGO2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		5	70	Ace	4	74	Ace	2	28	Ace		
+P35202	2	11	SEECIENPER	M	THI80_YEAST	Thiamine pyrophosphokinase			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%		1	62	Ace	2	38	Ace	1	24	Ace		
+A6ZTA3	2	13	SEEFIAVSTLAR	M	RIX1_YEAS7	Pre-rRNA-processing protein RIX1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%	P38883 (2-13)	2	48	Ace	3	71	Ace	1	30	Ace		
+P33775	2	9	SEEKTYKR	M	PMT1_YEAST	Dolichyl-phosphate-mannose--protein mannosyltransferase 1			?	?	?	1,2,3	100% Ac	100%	100%	98%	?		95%	100%		2	61	Ace	2	52	Ace	1	30	Ace		
+P53952	2	9	SEFKIVSR	M	YNF0_YEAST	Uncharacterized protein YNL050C				?	?	2,3	100% Ac		100%	100%									1	39	Ace	1	30	Ace		
+P14741	2	12	SEFNITETYLR	M	EI2BA_YEAST	Translation initiation factor eIF-2B subunit alpha			?	?	?	1,2,3	100% Ac	100%	100%	100%						1	36	Ace	1	66	Ace	2	30	Ace		
+P06169	2	13	SEITLGKYLFER	M	PDC1_YEAST	Pyruvate decarboxylase isozyme 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%	P16467 (2-13)^AP26263 (2-13)	60	90	Ace	84	94	Ace	75	30	Ace		
+Q03771	2	9	SELEATIR	M	YD161_YEAST	UPF0661 TPR repeat-containing protein YDR161W			?	?	?	1,2,3	100% Ac	100%	100%	100%						3	67	Ace	2	62	Ace	3	30	Ace		
+P47083	2	14	SELFGVLKSNAGR	M	MPP10_YEAST	U3 small nucleolar RNA-associated protein MPP10			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	45	Ace	3	108	Ace	1	30	Ace		
+Q12033	2	11	SELLAIPLKR	M	PALA_YEAST	pH-response regulator protein palA/RIM20				?		2	100% Ac		100%										1	30	Ace					
+P40079	2	24	SELNALLKDINGSLTATSESLER	M	LCP5_YEAST	U3 small nucleolar ribonucleoprotein protein LCP5			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.D.		1	76	Ace	1	70	Ace	2	30	Ace		
+A6ZR39	2	10	SELTEAEKR	M	GET2_YEAS7	Golgi to ER traffic protein 2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%	B3LRK1 (2-10)^AP40056 (2-10)	1	62	Ace	2	67	Ace	1	30	Ace		
+Q12176	2	15	SENNGNPLDLSSLR	M	MAK21_YEAST	Ribosome biogenesis protein MAK21			?	?	?	1,2,3	100% Ac	100%	99%	100%						1	72	Ace	1	74	Ace	1	30	Ace		
+Q05580	2	13	SESVKENVTPTR	M	YD266_YEAST	LIM domain and RING finger protein YDR266C			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	54	Ace	1	54	Ace	2	31	Ace		
+P51862	2	12	SETNVDSLGDR	M	ROM2_YEAST	RHO1 GDP-GTP exchange protein 2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%		1	91	Ace	1	35	Ace	1	27	Ace		
+A6ZZ25	2	17	SEVAPEEIIENADGSR	M	EIF3G_YEAS7	Eukaryotic translation initiation factor 3 subunit G			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%	Q04067 (2-17)	6	108	Ace	4	104	Ace	5	28	Ace		
+P20081	2	13	SEVIEGNVKIDR	M	FKBP_YEAST	FK506-binding protein 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		71	115	Ace	77	111	Ace	52	31	Ace		
+P38792	2	10	SEVITITKR	M	RRP4_YEAST	Exosome complex component RRP4			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		2	55	Ace	2	59	Ace	3	28	Ace		
+P53076	2	10	SEYMDDVDR	M	VID30_YEAST	Vacuolar import and degradation protein 30			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	28	Ace	2	30	Ace	2	19	Ace		
+P17709	2	12	SFDDLHKATER	M	HXKG_YEAST	Glucokinase-1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.D.	100%		9	67	Ace	7	82	Ace	3	30	Ace		
+P19524	2	8	SFEVGTR	M	MYO2_YEAST	Myosin-2				?	?	2,3	100% Ac		100%	100%									1	53	Ace	2	31	Ace		
+P53258	2	8	SFFDSLR	M	GYP2_YEAST	GTPase-activating protein GYP2			?			1	100% Ac	100%								1	37	Ace								
+P25644	2	13	SFFGLENSGNAR	M	PAT1_YEAST	DNA topoisomerase 2-associated protein PAT1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	92	Ace	3	94	Ace	1	29	Ace		
+P43563	2	11	SFFNFKAFGR	M	MOB2_YEAST	CBK1 kinase activator protein MOB2			?	?	?	1,2,3	100% Ac	100%	100%	100%						2	59	Ace	1	45	Ace	2	30	Ace		
+Q05998	2	9	SFGSKVSR	M	THI7_YEAST	Thiamine transporter					?	3	N.D.			57%												1	31	Ace		
+P39743	2	12	SFKGFTKAVSR	M	RV167_YEAST	Reduced viability upon starvation protein 167			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	52	Ace	1	43	Ace	2	29	Ace		
+Q00245	2	17	SFLCGSASTSNKPIER	M	RHO3_YEAST	GTP-binding protein RHO3			?	?	?	1,2,3	100% Ac	100%	100%	100%						1	90	Ace	2	95	Ace	1	29	Ace		
+P53507	2	16	SFLPSFILSDESKER	M	TOM7_YEAST	Mitochondrial import receptor subunit TOM7			?	?	?	1,2,3	partial Ac-	N.D.	6%	0%	?		21%	N.I.		1	65	AcD3C13	2	81	AcD3C13	1	30	AcD3C13		
+P15992	2	23	SFNSPFFDFFDNINNEVDAFNR	M	HSP26_YEAST	Heat shock protein 26			?	?	?	1,2,3	100% Ac	100%	100%	100%						2	47	Ace	3	71	Ace	2	24	Ace		
+P21243	2	14	SGAAAASAAGYDR	M	PSA6_YEAST	Proteasome component C7-alpha			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		7	111	Ace	2	100	Ace	5	28	Ace		
+P00546	2	10	SGELANYKR	M	CDC28_YEAST	Cell division control protein 28			?	?		1,2	100% Ac	100%	100%		?		100%	N.I.		1	49	Ace	1	64	Ace					
+P43593	2	11	SGETFEFNIR	M	UBP6_YEAST	Ubiquitin carboxyl-terminal hydrolase 6			?	?	?	1,2,3	partial Ac-	93%	91%	96%	?		100%	100%		1	62	Ace	2	60	Ace	2	29	Ace		
+P32458	2	12	SGIIDASSALR	M	CDC11_YEAST	Cell division control protein 11			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	76	Ace	2	81	Ace	1	30	Ace		
+Q06440	2	7	SGKFVR	M	CORO_YEAST	Coronin-like protein			?	?	?	1,2,3	100% Ac	100%	100%	100%						1	31	Ace	2	43	Ace	1	30	Ace		
+P53833	2	15	SGSLKSLDKKIAKR	M	POP3_YEAST	Ribonucleases P/MRP protein subunit POP3					?	3	N.D.			100%												1	21	Ace		
+Q02796	2	11	SGYTGNNYSR	M	LGE1_YEAST	Transcriptional regulatory protein LGE1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.D.	93%		1	32	Ace	1	40	Ace	1	25	Ace		
+P07283	2	28	SIAEFAYKEKPETLVLFDVDGTLTPAR	M	PMM_YEAST	Phosphomannomutase			?			1	partial Ac-	91%								1	40	Ace								
+Q06078	2	8	SIDLKKR	M	UTP21_YEAST	U3 small nucleolar RNA-associated protein 21			?	?	?	1,2,3	100% Ac	100%	100%	100%						2	42	Ace	1	45	Ace	1	26	Ace		
+P32911	2	29	SIENLKSFDPFADTGDDETATSNYIHIR	M	SUI1_YEAST	Eukaryotic translation initiation factor eIF-1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.D.		3	72	Ace	3	67	Ace	6	26	Ace		
+P14020	2	24	SIEYSVIVPAYHEKLNIKPLTTR	M	DPM1_YEAST	Dolichol-phosphate mannosyltransferase				?		2	partial Ac-		91%										1	40	Ace					
+P38431	2	7	SINICR	M	IF5_YEAST	Eukaryotic translation initiation factor 5			?	?	?	1,2,3	100% Ac	100%	100%	100%						2	45	Ace	2	43	Ace	2	30	Ace		
+P36973	2	16	SISESYAKEIKTAFR	M	APT2_YEAST	Adenine phosphoribosyltransferase 2					?	3	N.D.			100%												2	30	Ace		
+P27616	2	17	SITKTELDGILPLVAR	M	PUR7_YEAST	Phosphoribosylaminoimidazole-succinocarboxamide synthase			?	?	?	1,2,3	100% Ac	100%	93%	100%	?		100%	100%		7	65	Ace	6	55	Ace	6	26	Ace		
+P42934	2	20	SKAKGTGFSSIDTEDENLR	M	PMT6_YEAST	Dolichyl-phosphate-mannose--protein mannosyltransferase 6			?			1	100% Ac	100%			?		100%	N.I.		1	31	Ace								
+P03962	2	9	SKATYKER	M	PYRF_YEAST	Orotidine 5'-phosphate decarboxylase			?	?	?	1,2,3	partial Ac-	97%	89%	93%	?		100%	N.I.		5	47	Ace	5	56	Ace	4	30	Ace		
+P10591	2	23	SKAVGIDLGTTYSCVAHFANDR	M	HSP71_YEAST	Heat shock protein SSA1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%	P22202 (2-23)	17	158	Ace	7	118	Ace	4	29	Ace		
+P10592	2	23	SKAVGIDLGTTYSCVAHFSNDR	M	HSP72_YEAST	Heat shock protein SSA2			?		?	1,3	100% Ac	100%		100%						5	101	Ace				1	28	Ace		
+P23287	2	9	SKDLNSSR	M	PP2B1_YEAST	Serine/threonine-protein phosphatase 2B catalytic subunit A1					?	3	N.D.			100%	?		100%	98%								1	30	Ace		
+P40325	2	22	SKDTHDDELPSYEDVIKEEER	M	HUA1_YEAST	Proline-rich protein HUA1			?	?		1,2	100% Ac	100%	100%							2	67	Ace	2	99	Ace					
+A6ZSX1	2	7	SKIVKR	M	RRP3_YEAS7	ATP-dependent rRNA helicase RRP3					?	3	N.D.			84%					P38712 (2-7)^AQ06245 (333-338)							2	20	AcD3C13		
+Q03661	2	11	SKKKETFTPR	M	ESC1_YEAST	Silent chromatin protein ESC1			?		?	1,3	partial Ac-	27%		N.D.	?		N.I.	21%		1	50	AcD3C13				2	26	Ace,AcD3C13		
+P47166	2	10	SKKLSLEER	M	SGM1_YEAST	Protein SGM1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	97%		1	48	Ace	4	66	Ace	1	29	Ace		
+A6ZRN4	2	15	SKLFLDELPESLSR	M	RT106_YEAS7	Histone chaperone RTT106				?	?	2,3	100% Ac		100%	100%					P40161 (2-15)				1	77	Ace	3	30	Ace		
+P53848	2	12	SKLFSTVNSAR	M	FOL1_YEAST	Folic acid synthesis protein FOL1			?		?	1,3	100% Ac	100%		100%						1	59	Ace				1	30	Ace		
+Q04231	2	11	SKSTNVSYER	M	RAD33_YEAST	DNA repair protein RAD33			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%		1	57	Ace	1	54	Ace	1	30	Ace		
+P53628	2	14	SKVMKPSNGKGSR	M	SNF12_YEAST	Transcription regulatory protein SNF12			?		?	1,3	100% Ac	100%		100%	?		94%	94%		2	53	Ace				1	30	Ace		
+Q06489	2	10	SLEAIVFDR	M	MTNA_YEAST	Methylthioribose-1-phosphate isomerase			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		3	74	Ace	4	84	Ace	3	30	Ace		
+P53290	2	18	SLEATDSKAMVLLMGVR	M	GTR2_YEAST	GTP-binding protein GTR2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%		6	99	Ace	2	35	Ace	3	30	Ace		
+P47160	2	20	SLEDTLANMSLYDAKKYFR	M	ENT3_YEAST	Epsin-3			?		?	1,3	100% Ac	100%		100%	?		N.I.	100%		2	60	Ace				1	29	Ace		
+Q08920	2	17	SLEEFDEVKYDHSTKR	M	NCBP2_YEAST	Nuclear cap-binding protein subunit 2	?		?	?	?	1,2,3	partial Ac-	93%	64%	N.D.	?		94%	90%		3	108	Ace	2	86	Ace	2	29	Ace		
+Q05050	2	10	SLISAVEDR	M	YMS1_YEAST	Uncharacterized protein YMR031C			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	64	Ace	2	64	Ace	1	30	Ace		
+P53154	2	19	SLISILSPLITSEGLDSR	M	GUP1_YEAST	Glycerol uptake protein 1			?	?	?	1,2,3	partial Ac-	86%	80%	86%	?		N.I.	79%		1	53	Ace	1	97	Ace	1	29	Ace		
+P18412	2	14	SLKEDDFGKDNSR	M	TEC1_YEAST	Ty transcription activator TEC1			?			1	100% Ac	100%			?		100%	100%		1	71	Ace								
+P43577	2	10	SLPDGFYIR	M	GNA1_YEAST	Glucosamine 6-phosphate N-acetyltransferase			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		1	63	Ace	3	46	Ace	1	30	Ace		
+Q12377	2	12	SLPGSKLEEAR	M	RPN6_YEAST	26S proteasome regulatory subunit RPN6			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%		1	64	Ace	3	57	Ace	1	30	Ace		
+P39107	2	9	SLSLVSYR	M	MNN9_YEAST	Mannan polymerase complexes subunit MNN9			?	?		1,2	partial Ac-	15%	12%							2	58	AcD3C13	1	58	AcD3C13					
+A6ZXB7	2	12	SLSNKTVKELR	M	CSN5_YEAS7	COP9 signalosome complex subunit 5				?	?	2,3	100% Ac		100%	100%	?		N.I.	100%	B3LH96 (2-12)^AQ12468 (2-12)				1	53	Ace	1	27	Ace		
+P39009	2	7	SLSTKR	M	DUN1_YEAST	DNA damage response protein kinase DUN1					?	3	N.D.			100%												1	28	Ace		
+P32565	2	14	SLTTAAPLLALLR	M	RPN2_YEAST	26S proteasome regulatory subunit RPN2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	74	Ace	1	67	Ace	1	25	Ace		
+O13563	2	11	SMSSTVIKFR	M	RPN13_YEAST	26S proteasome regulatory subunit RPN13			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	61	Ace	3	47	Ace	2	30	Ace		
+Q04458	2	25	SNDGSKILNYTPVSKIDEIVEISR	M	HFD1_YEAST	Putative fatty aldehyde dehydrogenase HFD1				?		2	100% Ac		100%										1	44	Ace					
+Q03497	2	27	SNDPSAVSELPDKDSLDNGISNDNER	M	STE20_YEAST	Serine/threonine-protein kinase STE20			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.D.	N.I.		1	50	Ace	1	82	Ace	1	25	Ace		
+P22035	2	10	SNISTKDIR	M	BAS1_YEAST	Myb-like DNA-binding protein BAS1			?	?	?	1,2,3	partial Ac-	N.D.	88%	N.D.						1	48	Ace	1	77	Ace	1	30	Ace		
+A6ZKW8	2	19	SNITYVKGNILKPKSYAR	M	POA1_YEAS7	ADP-ribose 1''-phosphate phosphatase			?	?	?	1,2,3	100% Ac	100%	100%	100%					P38218 (2-19)	2	50	Ace	1	73	Ace	2	27	Ace		
+P07703	2	11	SNIVGIEYNR	M	RPAC1_YEAST	DNA-directed RNA polymerases I and III subunit RPAC1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		2	78	Ace	4	86	Ace	3	30	Ace		
+P27637	2	25	SNKEEHVDETSASGVKEVSSIAAR	M	BUD14_YEAST	Bud site selection protein 14					?	3	N.D.			100%												1	29	Ace		
+P29952	2	7	SNKLFR	M	MPI_YEAST	Mannose-6-phosphate isomerase			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	37	Ace	4	51	Ace	3	30	Ace		
+Q12156	2	12	SNLYKIGTETR	M	YD063_YEAST	Uncharacterized protein YDR063W			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	35	Ace	3	87	Ace	3	30	Ace		
+Q12395	2	8	SNNKIKR	M	DCN1_YEAST	Defective in cullin neddylation protein 1					?	3	N.D.			100%												1	29	Ace		
+Q03735	2	16	SNSNSKKPVANYAYR	M	NAB6_YEAST	RNA-binding protein NAB6			?	?	?	1,2,3	100% Ac	100%	100%	100%						1	82	Ace	1	40	Ace	2	30	Ace		
+P48412	2	18	SNVAGELKNSEGKKKGR	M	UPF3_YEAST	Nonsense-mediated mRNA decay protein 3				?		2	100% Ac		100%										1	93	Ace					
+Q04869	2	16	SPLNVGIVGTGIFAR	M	YM94_YEAST	Uncharacterized protein YMR315W			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		1	68	AcD3C13	3	107	AcD3C13	1	28	AcD3C13		
+Q04304	2	17	SPMKVAVVGASGKVGR	M	YMY0_YEAST	UPF0659 protein YMR090W			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		6	77	AcD3C13	4	66	AcD3C13	7	28	AcD3C13		
+P04840	2	11	SPPVYSDISR	M	VDAC1_YEAST	Mitochondrial outer membrane protein porin 1			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	N.I.		2	60	AcD3C13	2	63	AcD3C13	1	30	AcD3C13		
+P02294	2	33	SSAAEKKPASKAPAEKKPAAKKTSTSVDGKKR	M	H2B2_YEAST	Histone H2B.2			?	?	?	1,2,3	N.D.	N.D.	N.D.	100%	?		100%	98%		2	83	Ace	2	56	Ace	4	20	Ace		
+P05374	2	19	SSCKTTLSEMVGSVTKDR	M	PEM1_YEAST	Phosphatidylethanolamine N-methyltransferase			?		?	1,3	100% Ac	100%		100%	?		100%	100%		2	63	Ace				2	29	Ace		
+P38956	2	19	SSEIAYSNTNTNTENENR	M	SNF11_YEAST	Transcription regulatory protein SNF11			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	98%		2	133	Ace	1	97	Ace	2	23	Ace		
+P47045	2	14	SSESGKPIAKPIR	M	TIM54_YEAST	Mitochondrial import inner membrane translocase subunit TIM54				?		2	partial Ac-		38%										1	32	Ace					
+P26637	2	12	SSGLVLENTAR	M	SYLC_YEAST	Leucyl-tRNA synthetase, cytoplasmic			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		6	74	Ace	6	95	Ace	5	30	Ace		
+P40017	2	15	SSGSTIVSSDKSGR	M	YAT2_YEAST	Carnitine O-acetyltransferase YAT2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		2	96	Ace	1	74	Ace	2	30	Ace		
+P32607	2	21	SSIPAGTDPGSCGANFKNDR	M	RTG1_YEAST	Retrograde regulation protein 1					?	3	N.D.			100%												1	26	Ace		
+P20095	2	11	SSITSETGKR	M	PRP2_YEAST	Pre-mRNA-splicing factor ATP-dependent RNA helicase-like protein PRP2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		1	68	Ace	1	58	Ace	3	30	Ace		
+P46678	2	11	SSIVNKSGTR	M	TFC5_YEAST	Transcription factor TFIIIB component B''			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		1	55	Ace	1	53	Ace	1	30	Ace		
+P13382	2	12	SSKSEKLEKLR	M	DPOA_YEAST	DNA polymerase alpha catalytic subunit A			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.D.		1	62	Ace	1	68	Ace	1	27	Ace		
+P38280	2	15	SSLADTVEGSEAKR	M	YSW1_YEAST	Spore-specific protein YSW1					?	3	N.D.			100%												1	30	Ace		
+P22515	2	21	SSNNSGLSAAGEIDESLYSR	M	UBA1_YEAST	Ubiquitin-activating enzyme E1 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.D.	100%		11	126	Ace	12	126	Ace	15	26	Ace		
+P50947	2	27	SSPANLFPGLNDITDVLEEFPLATSR	M	PHO23_YEAST	Transcriptional regulatory protein PHO23					?	3	N.D.			100%												1	29	Ace		
+P38788	2	36	SSPVIGITFGNTSSSIAYINPKNDVDVIANPDGER	M	SSZ1_YEAST	Ribosome-associated complex subunit SSZ1				?		2	100% Ac		100%		?		N.I.	89%					2	33	Ace					
+P38753	2	9	SSSAIKIR	M	HSE1_YEAST	Class E vacuolar protein-sorting machinery protein HSE1			?	?	?	1,2,3	100% Ac	100%	91%	100%	?		100%	N.I.		2	63	Ace	1	35	Ace	2	28	Ace		
+P53723	2	15	SSSIFGPLTGFLER	M	YN8B_YEAST	UPF0674 endoplasmic reticulum membrane protein YNR021W			?	?	?	1,2,3	100% Ac	98%	100%	96%	?		N.I.	100%		1	89	Ace	2	60	Ace	2	30	Ace		
+P28495	2	23	SSSKFEEVINKIINDSPPGELR	M	CAPZA_YEAST	F-actin-capping protein subunit alpha			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.D.		3	70	Ace	4	76	Ace	1	30	Ace		
+P32327	2	11	SSSKKLAGLR	M	PYC2_YEAST	Pyruvate carboxylase 2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	73	Ace	3	55	Ace	3	27	Ace		
+P35728	2	8	SSTIFYR	M	MPE1_YEAST	Protein MPE1					?	3	N.D.			100%												1	30	Ace		
+Q12048	2	11	SSVESSPISR	M	ICY2_YEAST	Protein ICY2				?		2	100% Ac		100%										1	52	Ace					
+Q07657	2	13	STASTPPINLFR	M	SHS1_YEAST	Seventh homolog of septin 1			?	?	?	1,2,3	100% Ac	100%	100%	100%						1	51	Ace	1	44	Ace	1	31	Ace		
+P36105	2	13	STDSIVKASNWR	M	RL14A_YEAST	60S ribosomal protein L14-A				?		2	partial Ac-		97%						P38754 (2-13)				2	65	Ace					
+P53080	2	12	STDTMYFNSSR	M	EDC1_YEAST	Enhancer of mRNA-decapping protein 1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.D.		1	66	Ace	1	56	Ace	2	22	Ace		
+P28777	2	9	STFGKLFR	M	AROC_YEAST	Chorismate synthase			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		6	57	Ace	5	63	Ace	6	30	Ace		
+A6ZRD1	2	13	STFSASDFNSER	M	TMT1_YEAS7	Trans-aconitate 3-methyltransferase			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.	P32643 (2-13)	2	91	Ace	2	103	Ace	1	24	Ace		
+P38197	2	11	STGITYDEDR	M	YBD6_YEAST	UPF0001 protein YBL036C			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	64	Ace	4	59	Ace	2	25	Ace		
+A6ZZV7	2	16	STIKPSPSNNNLKVR	M	LAC1_YEAS7	Sphingosine N-acyltransferase LAC1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%	P28496 (2-16)	2	67	Ace	2	68	Ace	2	29	Ace		
+Q07532	2	14	STISTTTAPEFIR	M	IWR1_YEAST	Putative transcription factor IWR1				?	?	2,3	100% Ac		100%	100%	?		100%	100%					1	55	Ace	2	30	Ace		
+P38910	2	17	STLLKSAKSIVPLMDR	M	CH10_YEAST	10 kDa heat shock protein, mitochondrial			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		11	98	Ace	7	86	Ace	12	27	Ace		
+P32608	2	16	STLSDSDTETEVVSR	M	RTG2_YEAST	Retrograde regulation protein 2					?	3	N.D.			100%												1	27	Ace		
+Q00816	2	22	STNLANYFAGKKDIENEHVNR	M	HEX2_YEAST	Protein HEX2				?	?	2,3	100% Ac		100%	100%									1	95	Ace	1	29	Ace		
+P40970	2	9	STPANYTR	M	LCB2_YEAST	Serine palmitoyltransferase 2				?	?	2,3	100% Ac		100%	100%									1	36	Ace	1	30	Ace		
+P32589	2	20	STPFGLDLGNNNSVLAVAR	M	HSP7F_YEAST	Heat shock protein homolog SSE1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%	P32590 (2-20)	7	80	Ace	12	91	Ace	23	30	Ace		
+P40529	2	16	STSVPVKKALSALLR	M	AGE2_YEAST	ADP-ribosylation factor GTPase-activating protein effector protein 2				?	?	2,3	100% Ac		100%	100%									1	41	Ace	1	22	Ace		
+P05150	2	12	STTASTPSSLR	M	OTC_YEAST	Ornithine carbamoyltransferase			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		2	47	Ace	2	44	Ace	2	30	Ace		
+P39729	2	17	STTVEKIKAIEDEMAR	M	RBG1_YEAST	GTP-binding protein RBG1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		4	94	Ace	3	104	Ace	3	30	Ace		
+P81449	2	8	STVNVLR	M	ATPJ_YEAST	ATP synthase subunit e, mitochondrial			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		1	39	Ace	1	40	Ace	1	30	Ace		
+P38088	2	10	SVEDIKKAR	M	SYG_YEAST	Glycyl-tRNA synthetase 1			?	?	?	1,2,3	partial Ac-	89%	86%	87%	?		100%	N.D.		9	59	Ace	8	65	Ace	4	29	Ace		
+Q03435	2	8	SVEEKKR	M	NHP10_YEAST	Non-histone protein 10			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		4	47	Ace	1	48	Ace	1	30	Ace		
+P26784	2	18	SVEPVVVIDGKGHLVGR	M	RL16A_YEAST	60S ribosomal protein L16-A	?		?	?	?	1,2,3	partial Ac-	88%	71%	72%	?		85%	85%		18	113	Ace,AcD3C13	10	93	Ace,AcD3C13	6	27	Ace,AcD3C13		
+P32342	2	15	SVKPIDNYITNSVR	M	SRP21_YEAST	Signal recognition particle subunit SRP21			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		1	39	Ace	1	40	Ace	1	30	Ace		
+P46971	2	7	SVPKKR	M	PMT4_YEAST	Dolichyl-phosphate-mannose--protein mannosyltransferase 4			?			1	partial Ac-	90%								1	45	Ace								
+P53686	2	13	SVSTASTEMSVR	M	HST2_YEAST	NAD-dependent deacetylase HST2			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	71	Ace	3	71	Ace	3	28	Ace		
+P25343	2	12	SWEGFKKAINR	M	RV161_YEAST	Reduced viability upon starvation protein 161				?		2	100% Ac		100%										2	64	Ace					
+Q08873	2	17	SYDKKADVTSLDEDLR	M	SCP1_YEAST	Transgelin			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		2	77	Ace	3	77	Ace	1	29	Ace		
+A6ZTF2	2	17	SYGTINDMNESVTNYR	M	ATG22_YEAS7	Autophagy-related protein 22			?			1	N.D.	N.D.							P25568 (2-17)	1	57	AcD3C13								
+P53889	2	10	SYNYLKAAR	M	FMP41_YEAST	Uncharacterized mitochondrial hydrolase FMP41			?	?	?	1,2,3	partial Ac-	95%	89%	93%	?		N.I.	N.D.		2	69	Ace	4	65	AcD3C13,Ace	1	30	Ace		
+P47041	2	9	TAEDILLR	M	BIT61_YEAST	Target of rapamycin complex 2 subunit BIT61			?			1	100% free	0%			?		N.I.	13%		1	39	AcD3C13								
+Q12008	2	16	TASTPSNVMTLFLLR	M	PMG2_YEAST	Phosphoglycerate mutase 2			?		?	1,3	partial Ac-	36%		39%	?		N.I.	27%		3	63	AcD3C13,Ace				1	30	AcD3C13		
+P37303	2	18	TEFELPPKYITAANDLR	M	GLY1_YEAST	Low specificity L-threonine aldolase	?	?	?	?	?	1,2,3	partial Ac-	61%	39%	58%	?		59%	N.D.		14	65	Ace,AcD3C13	9	90	Ace,AcD3C13	6	30	AcD3C13,Ace		
+P00044	2	19	TEFKAGSAKKGATLFKTR	M	CYC1_YEAST	Cytochrome c iso-1			?	?	?	1,2,3	partial Ac-	4%	4%	5%	?		0%	0%		2	46	AcD3C13	2	57	AcD3C13	4	25	AcD3C13		
+P38604	2	17	TEFYSDTIGLPKTDPR	M	ERG7_YEAST	Lanosterol synthase			?	?	?	1,2,3	100% Ac	100%	100%	100%						1	32	Ace	1	51	Ace	1	30	Ace		
+P38747	2	19	TGMESGENLENMEDILAR	M	OTU2_YEAST	OTU domain-containing protein 2			?	?	?	1,2,3	partial Ac-	3%	0%	5%	?		0%	2%		6	118	AcD3C13	9	102	AcD3C13	2	24	AcD3C13		
+Q06204	2	9	TIESTLAR	M	YL446_YEAST	Putative hexokinase YLR446W					?	3	N.D.			0%												1	29	AcD3C13		
+A6ZRW1	2	11	TISLSNIKKR	M	NM111_YEAS7	Pro-apoptotic serine protease NMA111			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%	P53920 (2-11)	2	67	AcD3C13	2	48	AcD3C13	1	22	AcD3C13		
+A6ZUA1	2	11	TKEEIADKKR	M	DBP3_YEAS7	ATP-dependent RNA helicase DBP3			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%	P20447 (2-11)	3	53	AcD3C13	2	56	AcD3C13	3	27	AcD3C13		
+P39722	2	7	TKETIR	M	GEM1_YEAST	Mitochondrial Rho GTPase 1					?	3	N.D.			0%												1	27	AcD3C13		
+Q12040	2	18	TKEVPYYCDNDDNNIIR	M	YO283_YEAST	Probable phosphoglycerate mutase YOR283W			?	?	?	1,2,3	partial Ac-	4%	4%	6%						2	80	AcD3C13	2	72	AcD3C13	2	27	AcD3C13		
+P53280	2	13	TKKKAATNYAER	M	CF130_YEAST	Protein CAF130			?	?		1,2	100% free	0%	0%		?		0%	N.I.		1	59	AcD3C13	1	52	AcD3C13					
+P39986	2	13	TKKSFVSSPIVR	M	ATC6_YEAST	Probable cation-transporting ATPase 1			?	?	?	1,2,3	100% free	0%	0%	0%						2	56	AcD3C13	1	39	AcD3C13	1	25	AcD3C13		
+Q06147	2	8	TLKPSKR	M	LCB5_YEAST	Sphingoid long chain base kinase 5			?			1	100% free	0%								1	33	AcD3C13								
+P53090	2	20	TLPESKDFSYLFSDETNAR	M	ARO8_YEAST	Aromatic amino acid aminotransferase 1	?		?	?	?	1,2,3	partial Ac-	31%	19%	24%	?		33%	N.I.		3	68	AcD3C13	2	56	AcD3C13	2	29	AcD3C13		
+P38067	2	18	TLSKYSKPTLNDPNLFR	M	UGA2_YEAST	Succinate-semialdehyde dehydrogenase [NADP+]					?	3	N.D.			12%	?		N.I.	8%								2	29	AcD3C13		
+Q08438	2	11	TNKSSLKNNR	M	VHS3_YEAST	Protein VHS3			?	?	?	1,2,3	partial Ac-	6%	9%	N.D.	?		0%	N.I.		1	64	AcD3C13	1	67	AcD3C13	2	29	AcD3C13,Ace		
+P48415	2	8	TPEAKKR	M	SEC16_YEAST	COPII coat assembly protein SEC16					?	3	N.D.			0%	?		0%	N.I.								1	26	AcD3C13		
+A6ZSP9	2	11	TSATDKSIDR	M	LAG1_YEAS7	Sphingosine N-acyltransferase LAG1			?	?	?	1,2,3	N.D.	N.D.	N.D.	55%	?		37%	43%	P38703 (2-11)	2	82	AcD3C13,Ace	2	68	Ace,AcD3C13	2	30	Ace,AcD3C13		
+Q12149	2	12	TSENPDVLLSR	M	RRP6_YEAST	Exosome complex exonuclease RRP6			?			1	partial Ac-	94%			?		100%	N.I.		1	47	Ace								
+P21242	2	20	TSIGTGYDLSNSVFSPDGR	M	PSA3_YEAST	Proteasome component C1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		3	112	Ace	2	93	Ace	5	27	Ace		
+Q07825	2	11	TSKPSTSDGR	M	XPP_YEAST	Putative Xaa-Pro aminopeptidase					?	3	N.D.			100%												1	30	Ace		
+A6ZRY1	2	17	TSKVGEYEDVPEDESR	M	OCA1_YEAS7	Putative tyrosine-protein phosphatase OCA1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		N.I.	100%	P50946 (2-17)	1	51	Ace	2	59	Ace	1	27	Ace		
+Q08951	2	13	TSLYAPGAEDIR	M	AP3D_YEAST	AP-3 complex subunit delta			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	100%		1	45	Ace	1	64	Ace	1	30	Ace		
+P53394	2	10	TSNNSLLGR	M	SULX_YEAST	Putative sulfate transporter YPR003C					?	3	N.D.			100%												1	30	Ace		
+P32485	2	9	TTNEEFIR	M	HOG1_YEAST	Mitogen-activated protein kinase HOG1			?	?	?	1,2,3	100% Ac	100%	100%	100%	?		100%	N.I.		2	57	Ace	2	56	Ace	1	30	Ace		
+Q07362	2	12	TTTSTTSVDGR	M	PBP4_YEAST	Protein PBP4				?	?	2,3	N.D.		N.D.	93%	?		52%	48%					1	55	Ace	2	29	Ace		
+A6ZKU1	2	9	TVFLGIYR	M	SLA1_YEAS7	Actin cytoskeleton-regulatory complex protein SLA1				?	?	2,3	100% free		0%	0%					P32790 (2-9)				3	50	AcD3C13	3	29	AcD3C13		
+P38866	2	8	TVNDKKR	M	FMO1_YEAST	Thiol-specific monooxygenase					?	3	N.D.			0%	?		N.I.	0%								1	28	AcD3C13		
+P08679	2	10	TVPYLNSNR	M	CISY2_YEAST	Citrate synthase, peroxisomal			?	?	?	1,2,3	partial Ac-	10%	3%	8%						1	33	AcD3C13	1	60	AcD3C13	1	31	AcD3C13		
+Q05635	2	11	TVSNIGGEER	M	RNH2B_YEAST	Ribonuclease H2 subunit B			?	?	?	1,2,3	100% free	2%	0%	3%	?		0%	0%		1	89	AcD3C13	1	77	AcD3C13	1	30	AcD3C13		
+Q03940	2	23	VAISEVKENPGVNSSNSGAVTR	M	RUVB1_YEAST	RuvB-like protein 1			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	N.D.		3	100	AcD3C13	5	110	AcD3C13	2	30	AcD3C13		
+A6ZV63	2	6	VAKKR	M	SLX9_YEAST	Ribosome biogenesis protein SLX9					?	3	N.D.			0%					O14455 (72-76)^AP04449 (67-71)^AP05745 (72-76)^AP24000 (67-71)^AP53131 (660-664)^AP53251 (2-6)^AQ3E7A8 (61-65)							4	24	AcD3C13		
+P05750	2	9	VALISKKR	M	RS3_YEAST	40S ribosomal protein S3			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		27	57	AcD3C13	22	61	AcD3C13	31	19	AcD3C13		
+P35189	2	7	VATVKR	M	TAF14_YEAST	Transcription initiation factor TFIID subunit 14					?	3	N.D.			0%	?		0%	N.I.								3	28	AcD3C13		
+P38687	2	14	VAYSPIIATYGNR	M	SRP68_YEAST	Signal recognition particle subunit SRP68			?	?	?	1,2,3	100% free	N.D.	0%	0%	?		0%	0%		1	122	AcD3C13	2	107	AcD3C13	2	30	AcD3C13		
+P47013	2	11	VDGLNTSNIR	M	DS1P1_YEAST	Dihydrosphingosine 1-phosphate phosphatase LCB3				?	?	2,3	100% free		1%	0%									1	77	AcD3C13	1	31	AcD3C13		
+P40456	2	20	VDLMVPANDDPSNETDYSR	M	YI151_YEAST	Uncharacterized protein YIL151C				?		2	100% free		0%		?		N.I.	0%					1	40	AcD3C13					
+P38716	2	17	VDLSTALIHGDDKDNR	M	YHR2_YEAST	Uncharacterized trans-sulfuration enzyme YHR112C			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.D.	0%		1	93	AcD3C13	3	91	AcD3C13	1	30	AcD3C13		
+P49956	2	13	VDTAPYIGSLGR	M	CTF18_YEAST	Chromosome transmission fidelity protein 18				?		2	partial Ac-		76%										1	63	Ace					
+P38261	2	10	VEFSLKKAR	M	EXO84_YEAST	Exocyst complex component EXO84			?	?		1,2	100% free	0%	0%		?		0%	N.I.		1	78	AcD3C13	1	65	AcD3C13					
+P07172	2	7	VFDLKR	M	HIS8_YEAST	Histidinol-phosphate aminotransferase			?		?	1,3	100% free	0%		0%	?		0%	N.I.	P35728 (27-32)	1	30	AcD3C13				1	27	AcD3C13		
+Q05812	2	8	VFGFTKR	M	MSC3_YEAST	Meiotic sister-chromatid recombination protein 3				?		2	100% free		0%										1	31	AcD3C13					
+P20084	2	10	VFYKVTLSR	M	RM33_YEAST	54S ribosomal protein L33, mitochondrial					?	3	N.D.			0%												1	27	AcD3C13		
+Q07527	2	13	VGGALICKYLPR	M	TRM3_YEAST	tRNA guanosine-2'-O-methyltransferase TRM3	?		?	?		1,2	partial Ac-	14%	0%							1	49	AcD3C13	1	44	AcD3C13					
+P40483	2	13	VGSKDIDLFNLR	M	YIK8_YEAST	Putative zinc metalloproteinase YIL108W			?	?	?	1,2,3	100% free	1%	0%	0%	?		4%	N.I.		1	69	AcD3C13	1	85	AcD3C13	1	29	AcD3C13		
+Q06651	2	13	VIKEDCINNLAR	M	PIB1_YEAST	E3 ubiquitin-protein ligase PIB1			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.I.	0%		1	49	AcD3C13	1	50	AcD3C13	1	30	AcD3C13		
+P06208	2	16	VKESIIALAEHAASR	M	LEU1_YEAST	2-isopropylmalate synthase				?	?	2,3	100% free		0%	0%									1	78	AcD3C13	1	28	AcD3C13		
+P38968	2	9	VKLAEFSR	M	SEC31_YEAST	Protein transport protein SEC31			?	?	?	1,2,3	100% free	0%	0%	0%	?		N.D.	0%		3	62	AcD3C13	3	64	AcD3C13	3	29	AcD3C13		
+Q03677	2	16	VKVYIHDNKVDSDYR	M	MTND_YEAST	1,2-dihydroxy-3-keto-5-methylthiopentene dioxygenase				?	?	2,3	100% free		0%	0%	?		0%	0%					1	100	AcD3C13	2	30	AcD3C13		
+P20424	2	9	VLADLGKR	M	SRP54_YEAST	Signal recognition particle subunit SRP54			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		2	64	AcD3C13	2	55	AcD3C13	1	26	AcD3C13		
+Q01159	2	8	VLAMESR	M	MCE1_YEAST	mRNA-capping enzyme subunit alpha			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		2	51	AcD3C13	3	53	AcD3C13	2	30	AcD3C13		
+P38886	2	17	VLEATVLVIDNSEYSR	M	RPN10_YEAST	26S proteasome regulatory subunit RPN10			?	?	?	1,2,3	partial Ac-	8%	0%	N.D.	?		N.I.	0%		1	89	AcD3C13	7	83	AcD3C13	3	30	AcD3C13		
+Q12753	2	13	VLINGIKYACER	M	HAA1_YEAST	Transcriptional activator HAA1					?	3	N.D.			0%												1	30	AcD3C13		
+Q06512	2	14	VLLISEIKDIAKR	M	NOC4_YEAST	Nucleolar complex protein 4			?	?	?	1,2,3	100% free	0%	0%	0%						2	49	AcD3C13	2	56	AcD3C13	1	19	AcD3C13		
+P39010	2	10	VNELENVPR	M	AKR1_YEAST	Palmitoyltransferase AKR1				?		2	100% free		0%										1	68	AcD3C13					
+P38630	2	16	VNISDFFGKNKKSVR	M	RFC1_YEAST	Replication factor C subunit 1			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	N.I.		2	71	AcD3C13	1	63	AcD3C13	1	27	AcD3C13		
+P02405	2	8	VNVPKTR	M	RL44_YEAST	60S ribosomal protein L42			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		7	44	AcD3C13	4	43	AcD3C13	5	26	AcD3C13		
+P32462	2	8	VSALNPR	M	ERG24_YEAST	Delta(14)-sterol reductase					?	3	N.D.			0%												1	29	AcD3C13		
+P25656	2	7	VSLFKR	M	CDC50_YEAST	Cell division control protein 50			?		?	1,3	100% free	0%		0%					Q05131 (380-385)	1	34	AcD3C13				1	26	AcD3C13		
+P46973	2	12	VSSAVKCGICR	M	HIT1_YEAST	Protein HIT1				?	?	2,3	100% free		0%	0%									1	44	AcD3C13	1	30	AcD3C13		
+P40204	2	23	VSTPELKKYMDKKILLNINGSR	M	RUXG_YEAST	Small nuclear ribonucleoprotein G			?			1	100% free	0%								1	41	AcD3C13								
+P52286	2	15	VTSNVVLVSGEGER	M	SKP1_YEAST	Suppressor of kinetochore protein 1			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		7	100	AcD3C13	7	94	AcD3C13	4	30	AcD3C13		
+A6ZT71	2	10	VTVGVFSER	M	SOL3_YEAS7	6-phosphogluconolactonase 3			?	?	?	1,2,3	100% free	0%	0%	0%					B3LSS7 (2-10)^AB5VK90 (2-10)^AP38858 (2-10)	3	84	AcD3C13	2	84	AcD3C13	3	31	AcD3C13		
+P53720	2	15	VTYAGKLVLAPMVR	M	DUS2_YEAST	tRNA-dihydrouridine synthase 2					?	3	N.D.			0%												1	27	AcD3C13		
+P38276	2	11	VVLDKKLLER	M	YBY7_YEAST	UPF0303 protein YBR137W			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	0%		3	79	AcD3C13	4	76	AcD3C13	1	20	AcD3C13		
+Q12415	2	10	VVNTIYIAR	M	TFC7_YEAST	Transcription factor tau 55 kDa subunit			?		?	1,3	100% free	0%		0%	?		0%	N.I.		1	80	AcD3C13				1	29	AcD3C13		
+P32561	2	19	VYEATPFDPITVKPSDKR	M	RPD3_YEAST	Histone deacetylase RPD3			?	?	?	1,2,3	100% free	0%	0%	0%						1	39	AcD3C13	1	54	AcD3C13	2	29	AcD3C13		
+P07264	2	10	VYTPSKGPR	M	LEUC_YEAST	3-isopropylmalate dehydratase			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	N.D.		2	58	AcD3C13	1	63	AcD3C13	1	30	AcD3C13		
+P05986	2	12	YVDPMNNNEIR	M	KAPC_YEAST	cAMP-dependent protein kinase type 3			?	?	?	1,2,3	100% free	0%	0%	0%	?		0%	N.I.		1	51	AcD3C13	1	48	AcD3C13	1	28	AcD3C13		

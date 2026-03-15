@@ -1,0 +1,64 @@
+1. Requirements
+
+This analysis was developed and tested using R version 4.2.1.
+
+Before running the pipeline, all required R packages must be installed.
+
+To install all required packages, run the following commands in R:
+
+# Install BiocManager if needed
+if (!requireNamespace("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+
+# CRAN packages
+install.packages(c(
+  "ggplot2",
+  "viridis",
+  "curl",
+  "RSQLite",
+  "DBI",
+  "gplots",
+  "reshape2",
+  "ggpubr",
+  "ggseqlogo"
+))
+
+# Bioconductor packages
+BiocManager::install(c(
+  "Biostrings",
+  "GO.db",
+  "mgsa"
+))
+
+The necessary libraries are loaded automatically by the function init() defined in functions.R.
+
+2. Repository structure
+
+Description of files:
+
+script.R
+Main script executing the complete analysis pipeline.
+
+functions.R
+Collection of functions used throughout the analysis.
+
+inputData/
+Directory containing input datasets and annotation files.
+
+outputData/
+Directory where all output tables and figures will be written.
+This folder is created automatically by the script.
+
+3. Running the analysis
+
+Once all dependencies are installed, the full analysis can be executed by running the main script:
+
+source("script.R")
+
+The script:
+- loads the required packages and functions (functions.R)
+- loads the input data
+- performs all analyses
+- writes the results to the outputData/ directory.
+All output files (tables and figures) will be automatically generated in the outputData folder created by the script.
+

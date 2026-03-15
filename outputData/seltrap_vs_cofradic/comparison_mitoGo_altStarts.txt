@@ -1,0 +1,4 @@
+	nbNatA	nbNatB	nbNatC	percNatA	percNatB	percNatC
+cofradic	6	4	0	46.1538461538462	50	0
+common	1	1	0	7.69230769230769	12.5	0
+seltrap	6	3	12	46.1538461538462	37.5	100

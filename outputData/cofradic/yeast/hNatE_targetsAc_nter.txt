@@ -1,0 +1,10 @@
+total	14
+MA	1
+MF	1
+MI	3
+MK	2
+ML	1
+MS	2
+MT	1
+MV	1
+MY	2

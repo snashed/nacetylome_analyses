@@ -1,0 +1,12 @@
+MS	20
+MV	14
+MT	13
+MG	5
+ML	5
+MA	3
+MM	3
+MP	3
+MH	2
+MI	2
+MK	1
+MY	1

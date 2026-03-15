@@ -1,0 +1,10 @@
+total	30
+M	1
+MF	3
+MI	3
+MK	5
+ML	9
+MM	3
+MS	1
+MV	1
+MY	4
